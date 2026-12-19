@@ -7,7 +7,7 @@ const API =
   (window.location.port === "5173" ? "http://localhost:8000" : "");
 
 const SAMPLES = {
-  genuine: {
+  regular: {
     labelKey: "genuine",
     order: {
       name: "Priya Sharma", phone: "9812345678",
@@ -16,19 +16,10 @@ const SAMPLES = {
       past_orders: 6, past_rto: 0, is_first_order: false,
     },
   },
-  risky: {
-    labelKey: "risky",
-    order: {
-      name: "xkjqwrt", phone: "12345",
-      address: "ghar ke paas aa jana, Mumbai, 110001",
-      pincode: "110001", city: "Mumbai", order_value: 4999,
-      past_orders: 3, past_rto: 3, is_first_order: false,
-    },
-  },
-  hinglish: {
+  addressFix: {
     labelKey: "messy",
     order: {
-      name: "Rahul Verma", phone: "9812345678",
+      name: "Rahul Verma", phone: "9822034567",
       address: "bhaiya mandir ke paas wala ghar hai, chowk se left lena, Nanded - 400001",
       pincode: "400001", city: "Nanded", order_value: 3499,
       past_orders: 0, past_rto: 0, is_first_order: true,
@@ -37,10 +28,19 @@ const SAMPLES = {
   prepaid: {
     labelKey: "prepaidCase",
     order: {
-      name: "Amit Patel", phone: "12345",
-      address: "Flat 402, Sai Heights, MG Road, Pune, 110001",
+      name: "Amit Patel", phone: "9890012345",
+      address: "MG Road, near City Mall, Pune, 110001",
       pincode: "110001", city: "Pune", order_value: 2999,
       past_orders: 4, past_rto: 2, is_first_order: false,
+    },
+  },
+  repeatReturns: {
+    labelKey: "risky",
+    order: {
+      name: "Suresh Yadav", phone: "981234567",
+      address: "Main Bazaar, Mumbai, 110001",
+      pincode: "110001", city: "Mumbai", order_value: 4999,
+      past_orders: 5, past_rto: 3, is_first_order: false,
     },
   },
 };
@@ -48,9 +48,9 @@ const SAMPLES = {
 const SAMPLE_CSV = [
   "name,phone,address,pincode,city,order_value,past_orders,past_rto,is_first_order",
   'Priya Sharma,9812345678,"Flat 402, Sai Heights, MG Road, near City Mall, Pune, 411001",411001,Pune,1499,6,0,false',
-  'xkjqwrt,12345,"ghar ke paas aa jana, Mumbai, 110001",110001,Mumbai,4999,3,3,false',
-  'Rahul Verma,9812345678,"bhaiya mandir ke paas wala ghar hai, chowk se left lena, Nanded - 400001",400001,Nanded,3499,0,0,true',
-  'Amit Patel,12345,"Flat 402, Sai Heights, MG Road, Pune, 110001",110001,Pune,2999,4,2,false',
+  'Suresh Yadav,981234567,"Main Bazaar, Mumbai, 110001",110001,Mumbai,4999,5,3,false',
+  'Rahul Verma,9822034567,"bhaiya mandir ke paas wala ghar hai, chowk se left lena, Nanded - 400001",400001,Nanded,3499,0,0,true',
+  'Amit Patel,9890012345,"MG Road, near City Mall, Pune, 110001",110001,Pune,2999,4,2,false',
   'Sneha Rao,9822011223,"House No. 12, Station Road, near Railway Station, Nagpur, 440001",440001,Nagpur,899,2,0,false',
 ].join("\n");
 
@@ -62,7 +62,7 @@ const ACTION_COLOR = {
 export default function App() {
   const [lang, setLang] = useState("en");
   const t = STRINGS[lang];
-  const [order, setOrder] = useState(SAMPLES.hinglish.order);
+  const [order, setOrder] = useState(SAMPLES.addressFix.order);
   const [result, setResult] = useState(null);
   const [evaluation, setEvaluation] = useState(null);
   const [error, setError] = useState("");
@@ -191,6 +191,7 @@ export default function App() {
           <span>{t.mlPrecision} <b>60.3%</b></span>
           <span>AUC <b>0.708</b></span>
         </div>
+        <p className="side-note" style={{ fontSize: 12, marginTop: 14 }}>{t.demoNote}</p>
       </aside>
 
       <div className="content">

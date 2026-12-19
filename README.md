@@ -28,11 +28,12 @@ customer still pays most of the amount on delivery.
 
 ## Demo
 
-Sample orders in the UI: a genuine order (score 0, ship), a messy
-Hinglish address (score 45, call-verify — the parser still extracts the
-landmark, but the house number is missing and the pincode belongs to
-another city), a partial-prepaid case, and a fake-looking order
-(score 83, hold). Every result also shows **counterfactuals** —
+Sample orders in the UI are realistic merchant scenarios, one per
+action band: a regular customer (score 0, ship), an address that needs
+fixing — messy Hinglish text, house number missing, pincode of another
+city (score 45, call-verify; the parser still extracts the landmark),
+a partial-prepaid case (score 60, ask ₹300), and a repeat-returns
+customer with a mistyped phone number (score 82, hold). Every result also shows **counterfactuals** —
 "fix this one thing and the score drops to X" — so a risky order becomes
 a repair conversation instead of a silent rejection.
 

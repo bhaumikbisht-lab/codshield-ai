@@ -16,16 +16,17 @@ karta hai, taaki merchant pehle se decide kare — ship, verify, partial
 prepaid, ya hold."
 
 **0:45 — Live demo: messy Hinglish address**
-[Messy Hinglish sample click karo]
+[Address needs fixing sample click karo]
 "Ye ek real jaisa address hai — 'bhaiya mandir ke paas wala ghar hai, chowk
 se left lena, Nanded - 400001'. System ne landmark samajh liya, lekin score
 45 aaya, call-verify. Kyun? Har point ki wajah dikh rahi hai — pincode
 400001 Mumbai ka hai, Nanded ka nahi, +20. House number missing, +15. First
 order aur ₹3,499 ki value, +10. Aur neeche ye bhi hai ki kya fix karne se
 score kitna gir jayega. Matlab risky order reject nahi hota, repair hota hai."
-[Genuine sample click] "Genuine order — score 0, seedha ship."
-[Risky sample click] "Aur ye fake jaisa order — score 83, hold. Past me 3
-RTO, invalid phone, pincode mismatch, gibberish naam — sab wajah ke saath."
+[Regular customer sample click] "Regular customer — score 0, seedha ship."
+[Repeat returns sample click] "Aur ye repeat-returns customer — score 82,
+hold. Past me 3 RTO, phone number me ek digit kam, pincode mismatch,
+address adhoora — sab wajah ke saath, koi cartoon fake data nahi."
 
 **2:00 — Scoring explainability**
 "Score ek black box nahi hai. Weights pehle se domain logic se set hain —
