@@ -1,5 +1,7 @@
 # CODShield AI — Explainable COD RTO Risk Scorer with Partial-Prepaid Conversion
 
+**Live demo:** https://codshield-ai.onrender.com (free tier — first load after idle can take ~30–60s to wake)
+
 Cash-on-delivery (COD) is how much of India shops, but it has a costly
 failure mode: the parcel travels to the customer, nobody accepts/pays,
 and it travels back. That is an **RTO (return to origin)**. The merchant
