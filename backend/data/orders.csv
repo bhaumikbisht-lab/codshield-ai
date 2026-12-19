@@ -1,0 +1,401 @@
+order_id,name,phone,address,pincode,city,order_value,past_orders,past_rto,is_first_order,label_rto
+ORD0001,Deepak Chavan,7511615594,"Plot 143, A Wing, MG Road, behind SBI Bank, Hyderabad, 500001",500001,Hyderabad,2840,9,2,0,1
+ORD0002,Ritu Verma,8888888888,"House No. 138, Station Road, Mumbai, 400001",400001,Mumbai,1730,4,0,0,0
+ORD0003,Neha Deshmukh,9048281489,"House No. 394, Civil Lines, Jaipur, 302001",302001,Jaipur,2020,6,2,0,1
+ORD0004,ltjwgx,7930103105,"address yahi hai, Nagpur, 440001",440001,Nagpur,5630,2,2,0,1
+ORD0005,Ritu Singh,6260647468,"House No. 48, Shivaji Chowk, opp. Bus Stand, Jaipur, 302001",302001,Jaipur,1630,0,0,1,0
+ORD0006,Suresh Reddy,8751079911,"House No. 105, Civil Lines, Nagpur, 440001",440001,Nagpur,1270,0,0,1,0
+ORD0007,Kiran Singh,8242786801,"House No. 129, MG Road, behind SBI Bank, Chennai, 600001",600001,Chennai,3640,6,0,0,1
+ORD0008,Aarav Iyer,7654145868,"Plot 114, B Wing, Shivaji Chowk, bus stand ke samne, Nanded, 431601",431601,Nanded,640,2,0,0,1
+ORD0009,Karan Pawar,8648236629,"Nagpur, 440001",440001,Nagpur,1010,2,0,0,1
+ORD0010,Sanjay Chavan,32870831,"Flat 600, Shree Heights, Main Bazaar, near City Mall, Delhi, 110001",110001,Delhi,910,10,0,0,0
+ORD0011,Meera Sheikh,6666666666,"Flat 228, Shree Heights, Nehru Nagar, near Hanuman Mandir, Delhi, 110001",110001,Delhi,1600,1,0,0,0
+ORD0012,Anita Kulkarni,6465375564,"House No. 340, MG Road, opp. Government School, Lucknow, 226001",226001,Lucknow,980,0,0,1,0
+ORD0013,Meera Joshi,049663193,"Flat 335, Shree Heights, Gandhi Nagar, Nanded, 431601",431601,Nanded,910,4,0,0,0
+ORD0014,Sanjay Reddy,9996507527,"Plot 166, A Wing, Shivaji Chowk, kirana dukaan ke upar, Ahmedabad, 380001",380001,Ahmedabad,740,7,0,0,0
+ORD0015,cwmgt,8134352408,"call kar lena, Hyderabad, 226001",226001,Hyderabad,2580,0,0,1,0
+ORD0016,ztmckmms,341232812,"House No. 292, Ring Road, near City Mall, Ahmedabad, 380001",380001,Ahmedabad,1100,0,0,1,1
+ORD0017,Meera Deshmukh,8940139904,"House No. 42, Ring Road, Jaipur, 302001",302001,Jaipur,1190,4,0,0,0
+ORD0018,Imran Bisht,9034824771,"House No. 237, Main Bazaar, beside Petrol Pump, Jaipur, 302001",302001,Jaipur,1570,5,0,0,1
+ORD0019,Manish Pawar,9999999999,"Plot 260, B Wing, Lake Town, Kolkata, 700001",700001,Kolkata,4870,2,0,0,1
+ORD0020,Meera Iyer,9809134316,"Plot 437, C Wing, Civil Lines, behind SBI Bank, Chennai, 600001",600001,Chennai,670,5,0,0,0
+ORD0021,Farhan Patel,9959440640,"House No. 234, Lake Town, near Hanuman Mandir, Pune, 411001",411001,Pune,1680,5,0,0,0
+ORD0022,Sneha Chavan,9123685160,"Plot 423, B Wing, College Road, behind SBI Bank, Jaipur, 302001",302001,Jaipur,1020,5,0,0,0
+ORD0023,Imran Rao,8053773515,"Plot 381, C Wing, Gandhi Nagar, kirana dukaan ke upar, Jaipur, 302001",302001,Jaipur,1200,0,0,1,0
+ORD0024,vfdtspvx,6205395024,"Gandhi Nagar, Chennai, 600001",600001,Chennai,2010,0,0,1,0
+ORD0025,Arjun Reddy,7673657661,"Flat 304, Om Heights, Nehru Nagar, Lucknow, 226001",226001,Lucknow,4530,1,0,0,1
+ORD0026,Amit Sheikh,6940244550,"House No. 285, Civil Lines, bus stand ke samne, Nagpur, 440001",440001,Nagpur,970,1,0,0,0
+ORD0027,Kavita Singh,7432445107,"Flat 194, Shree Heights, Nehru Nagar, beside Petrol Pump, Nagpur, 440001",440001,Nagpur,1750,5,0,0,0
+ORD0028,ljhzgd,7777777777,"address yahi hai, Kolkata, 700001",700001,Kolkata,2330,0,0,1,1
+ORD0029,Anita Mehta,5359782071,"Flat 1236, Om Heights, Main Bazaar, Delhi, 110001",110001,Delhi,4000,1,0,0,0
+ORD0030,Farhan Kulkarni,9291486528,"House No. 73, Civil Lines, Lucknow, 226001",226001,Lucknow,3160,1,0,0,0
+ORD0031,Nikhil Chavan,9947383473,"House No. 85, College Road, near Railway Station, Lucknow, 226001",226001,Lucknow,4750,2,0,0,0
+ORD0032,Deepak Bisht,7779010432,"Plot 430, A Wing, Civil Lines, kirana dukaan ke upar, Delhi, 110001",110001,Delhi,2000,1,0,0,0
+ORD0033,Farhan Iyer,9706540515,"Plot 185, C Wing, Station Road, beside Petrol Pump, Delhi, 110001",110001,Delhi,1770,5,0,0,0
+ORD0034,Pooja Chavan,6692845115,"Flat 853, Om Heights, College Road, mandir ke paas, Pune, 411001",411001,Pune,1070,3,0,0,0
+ORD0035,Rohan Bisht,6027868144,"Flat 1185, Sai Heights, Station Road, near Railway Station, Kolkata, 700001",700001,Kolkata,2900,0,0,1,0
+ORD0036,Meera Kulkarni,8782911467,"Plot 63, A Wing, Shivaji Chowk, near City Mall, Nanded, 431601",431601,Nanded,760,1,0,0,1
+ORD0037,znxcbdcxl,2498182992,"call kar lena, Jaipur, 302001",302001,Jaipur,3090,5,1,0,0
+ORD0038,Anjali Nair,7787747016,"Flat 428, Sai Heights, Ring Road, near Railway Station, Hyderabad, 500001",500001,Hyderabad,2480,1,0,0,0
+ORD0039,Arjun Das,8239868000,"Bengaluru, 560001",560001,Bengaluru,3890,1,0,0,1
+ORD0040,Divya Nair,9230913075,"Flat 206, Om Heights, Ring Road, beside Petrol Pump, Nanded, 431601",431601,Nanded,850,6,0,0,0
+ORD0041,Meera Singh,9584419866,"Chennai, 600001",600001,Chennai,1000,2,0,0,0
+ORD0042,zfnmswvtg,6262067240,"Flat 284, Om Heights, Lake Town, beside Petrol Pump, Ahmedabad, 380001",380001,Ahmedabad,7100,3,0,0,0
+ORD0043,Imran Joshi,8301742684,"Plot 121, B Wing, College Road, chowk se left wala makan, Hyderabad, 380001",380001,Hyderabad,2070,0,0,1,0
+ORD0044,Nikhil Patel,7971870728,"House No. 294, Nehru Nagar, chowk se left wala makan, Delhi, 110001",110001,Delhi,1250,5,2,0,1
+ORD0045,Anita Gupta,9823004786,"House No. 339, Nehru Nagar, near City Mall, Delhi, 110001",110001,Delhi,1480,2,0,0,0
+ORD0046,Neha Verma,7644089268,"Flat 757, Shree Heights, Civil Lines, bus stand ke samne, Jaipur, 302001",302001,Jaipur,6150,2,0,0,0
+ORD0047,Aarav Nair,6139837354,"House No. 425, Shivaji Chowk, Delhi, 110001",110001,Delhi,890,9,0,0,0
+ORD0048,Priya Mishra,9725228728,"Flat 792, Sai Heights, Shivaji Chowk, near Hanuman Mandir, Pune, 411001",411001,Pune,2380,0,0,1,0
+ORD0049,Anita Rao,621182339,"Plot 9, C Wing, Nehru Nagar, Jaipur, 302001",302001,Jaipur,970,0,0,1,1
+ORD0050,dmhxkxqw,6489025039,"Jaipur, 302001",302001,Jaipur,5850,0,0,1,0
+ORD0051,splfgdh,6426265511,"Flat 276, Om Heights, Ring Road, bus stand ke samne, Pune, 411001",411001,Pune,640,4,0,0,0
+ORD0052,Lakshmi Nair,5657569245,"Flat 1038, Shree Heights, Ring Road, mandir ke paas, Delhi, 110001",110001,Delhi,1110,1,0,0,0
+ORD0053,Karan Pawar,7434266179,"Plot 150, B Wing, Station Road, Hyderabad, 500001",500001,Hyderabad,1730,8,1,0,1
+ORD0054,Suresh Das,1461125457,"House No. 354, Nehru Nagar, Ahmedabad, 380001",380001,Ahmedabad,5420,0,0,1,1
+ORD0055,Sneha Reddy,7341918255,"Flat 980, Sai Heights, Shivaji Chowk, Pune, 440001",440001,Pune,1230,3,0,0,0
+ORD0056,Aarav Das,6666666666,"Flat 1103, Sai Heights, Gandhi Nagar, school ke peeche wala ghar, Lucknow, 226001",226001,Lucknow,3500,0,0,1,0
+ORD0057,sfkjx,783613407,"Nehru Nagar, Jaipur, 302001",302001,Jaipur,2180,7,1,0,1
+ORD0058,spdwq,6168457759,"Main Bazaar, Nagpur, 440001",440001,Nagpur,3080,0,0,1,0
+ORD0059,Lakshmi Iyer,8415206436,"Plot 466, B Wing, Gandhi Nagar, school ke peeche wala ghar, Hyderabad, 500001",500001,Hyderabad,1120,0,0,1,0
+ORD0060,Neha Kulkarni,97311219,"Flat 437, Sai Heights, MG Road, opp. Bus Stand, Bengaluru, 560001",560001,Bengaluru,2760,0,0,1,1
+ORD0061,Aarav Reddy,2696582710,"House No. 327, Ring Road, near City Mall, Delhi, 110001",110001,Delhi,5920,0,0,1,1
+ORD0062,Sanjay Reddy,6421020275,"House No. 374, Shivaji Chowk, kirana dukaan ke upar, Nagpur, 440001",440001,Nagpur,2290,0,0,1,0
+ORD0063,Rahul Sheikh,7208635365,"Plot 2, A Wing, MG Road, kirana dukaan ke upar, Hyderabad, 500001",500001,Hyderabad,7180,3,0,0,1
+ORD0064,Kiran Rao,7670241038,"Plot 337, C Wing, Main Bazaar, bus stand ke samne, Nanded, 431601",431601,Nanded,1540,5,0,0,1
+ORD0065,pqvcml,9411249035,"Plot 275, A Wing, Civil Lines, Kolkata, 700001",700001,Kolkata,2520,1,0,0,1
+ORD0066,Kiran Singh,9706625324,"House No. 22, College Road, near Hanuman Mandir, Delhi, 110001",110001,Delhi,950,0,0,1,0
+ORD0067,Anjali Reddy,6407859321,"Flat 896, Sai Heights, Ring Road, school ke peeche wala ghar, Jaipur, 302001",302001,Jaipur,9040,6,0,0,1
+ORD0068,Rahul Rao,8250029218,"Flat 102, Sai Heights, MG Road, opp. Bus Stand, Bengaluru, 560001",560001,Bengaluru,1980,4,0,0,0
+ORD0069,Sneha Das,7777777777,"House No. 201, Ring Road, Nanded, 431601",431601,Nanded,1540,0,0,1,0
+ORD0070,Divya Deshmukh,7621815997,"House No. 38, MG Road, mandir ke paas, Lucknow, 226001",226001,Lucknow,1110,3,0,0,0
+ORD0071,Anjali Reddy,9256527047,"Flat 643, Shree Heights, College Road, Delhi, 110001",110001,Delhi,3310,1,0,0,0
+ORD0072,Vikram Mehta,7332061632,"House No. 347, Ring Road, near Hanuman Mandir, Mumbai, 400001",400001,Mumbai,810,8,0,0,0
+ORD0073,Farhan Iyer,745054447,"Flat 923, Shree Heights, Ring Road, behind SBI Bank, Chennai, 600001",600001,Chennai,1690,2,0,0,0
+ORD0074,Kavita Das,8578610357,"Civil Lines, Hyderabad, 500001",500001,Hyderabad,3090,2,1,0,0
+ORD0075,Aarav Mishra,9574374896,"Flat 726, Om Heights, Lake Town, near Railway Station, Lucknow, 226001",226001,Lucknow,1340,9,0,0,0
+ORD0076,Ritu Singh,7777777777,"Plot 327, C Wing, College Road, behind SBI Bank, Hyderabad, 500001",500001,Hyderabad,620,5,0,0,1
+ORD0077,jhxhtdg,9252175250,"Civil Lines, Bengaluru, 560001",560001,Bengaluru,1880,4,0,0,1
+ORD0078,Sneha Rao,7260332309,"Plot 69, B Wing, Civil Lines, Lucknow, 226001",226001,Lucknow,2280,6,0,0,1
+ORD0079,Priya Pawar,6739348356,"Station Road, Delhi, 110001",110001,Delhi,1520,1,0,0,0
+ORD0080,Ritu Kulkarni,6552166746,"Mumbai, 500001",500001,Mumbai,1130,6,0,0,0
+ORD0081,zcbhvtthd,8889163756,"Nanded, 431601",431601,Nanded,710,2,0,0,1
+ORD0082,Anjali Sharma,9589975711,"Plot 344, B Wing, College Road, opp. Government School, Nagpur, 440001",440001,Nagpur,1520,0,0,1,0
+ORD0083,Farhan Bisht,6869782922,"House No. 302, Nehru Nagar, Ahmedabad, 380001",380001,Ahmedabad,740,2,0,0,0
+ORD0084,Aarav Verma,8879968460,"Flat 761, Om Heights, Gandhi Nagar, Nagpur, 440001",440001,Nagpur,330,0,0,1,0
+ORD0085,Shreya Nair,5004397359,"Flat 197, Sai Heights, Lake Town, opp. Government School, Jaipur, 302001",302001,Jaipur,2730,9,0,0,0
+ORD0086,Geeta Sharma,8335554398,"Hyderabad, 500001",500001,Hyderabad,1350,0,0,1,0
+ORD0087,Priya Khan,7613861207,"Station Road, Jaipur, 302001",302001,Jaipur,1910,0,0,1,1
+ORD0088,Geeta Khan,8088210099,"call kar lena, Bengaluru, 560001",560001,Bengaluru,2480,0,0,1,0
+ORD0089,xgxxpnr,314913577,"Delhi, 600001",600001,Delhi,1020,0,0,1,1
+ORD0090,Meera Sheikh,7084887256,"Plot 39, C Wing, MG Road, chowk se left wala makan, Hyderabad, 500001",500001,Hyderabad,1320,2,0,0,0
+ORD0091,Karan Verma,9005184498,"Civil Lines, Hyderabad, 500001",500001,Hyderabad,880,4,0,0,0
+ORD0092,Vikram Deshmukh,6299228092,"Main Bazaar, Ahmedabad, 380001",380001,Ahmedabad,1740,3,0,0,0
+ORD0093,zwbrvr,127990881,"call kar lena, Pune, 411001",411001,Pune,1800,1,0,0,0
+ORD0094,Sanjay Pawar,8486959463,"Flat 319, Shree Heights, Civil Lines, Lucknow, 226001",226001,Lucknow,1440,2,0,0,1
+ORD0095,Karan Bisht,9999999999,"Flat 232, Sai Heights, Ring Road, mandir ke paas, Delhi, 110001",110001,Delhi,1650,2,0,0,0
+ORD0096,Divya Mishra,8543937690,"Flat 241, Shree Heights, Shivaji Chowk, near Railway Station, Chennai, 600001",600001,Chennai,2550,0,0,1,1
+ORD0097,Neha Nair,6434165182,"Flat 571, Sai Heights, Shivaji Chowk, behind SBI Bank, Delhi, 110001",110001,Delhi,2880,2,0,0,0
+ORD0098,Meera Deshmukh,7086780856,"Flat 1147, Sai Heights, Lake Town, Lucknow, 226001",226001,Lucknow,1310,1,0,0,0
+ORD0099,Varun Sheikh,6267288574,"Flat 881, Shree Heights, Nehru Nagar, bus stand ke samne, Nanded, 431601",431601,Nanded,2100,0,0,1,1
+ORD0100,Arjun Mehta,7256996112,"Plot 378, B Wing, College Road, near Hanuman Mandir, Chennai, 600001",600001,Chennai,820,5,0,0,0
+ORD0101,Geeta Reddy,7282005577,"Flat 899, Sai Heights, Station Road, school ke peeche wala ghar, Delhi, 110001",110001,Delhi,700,1,0,0,0
+ORD0102,Rahul Kulkarni,8368663266,"Shivaji Chowk, Ahmedabad, 380001",380001,Ahmedabad,520,3,0,0,1
+ORD0103,Priya Mehta,7073564757,"Chennai, 600001",600001,Chennai,1560,0,0,1,1
+ORD0104,Sanjay Gupta,6313650249,"House No. 282, Nehru Nagar, behind SBI Bank, Kolkata, 700001",700001,Kolkata,560,0,0,1,1
+ORD0105,Ritu Nair,6652407784,"College Road, Nagpur, 440001",440001,Nagpur,570,3,0,0,1
+ORD0106,Sneha Patel,6181022031,"House No. 393, Nehru Nagar, kirana dukaan ke upar, Jaipur, 302001",302001,Jaipur,3730,6,0,0,1
+ORD0107,Arjun Deshmukh,9195761228,"Hyderabad, 431601",431601,Hyderabad,2230,4,1,0,1
+ORD0108,pgglpxkk,7777777777,"Lake Town, Hyderabad, 500001",500001,Hyderabad,4140,0,0,1,0
+ORD0109,cnwxgnvkg,9999999999,"Hyderabad, 500001",500001,Hyderabad,1450,0,0,1,0
+ORD0110,Vikram Kulkarni,7777777777,"Bengaluru, 560001",560001,Bengaluru,2800,8,1,0,0
+ORD0111,Vikram Rao,7043940701,"House No. 343, MG Road, beside Petrol Pump, Bengaluru, 560001",560001,Bengaluru,1190,1,0,0,0
+ORD0112,Farhan Bisht,1843256216,"ghar ke paas aa jana, Bengaluru, 431601",431601,Bengaluru,3120,5,5,0,1
+ORD0113,Shreya Gupta,8231220994,"Plot 451, B Wing, Main Bazaar, Mumbai, 400001",400001,Mumbai,1660,2,0,0,0
+ORD0114,Lakshmi Patel,6965699988,"Flat 766, Sai Heights, Ring Road, near Hanuman Mandir, Hyderabad, 500001",500001,Hyderabad,700,3,0,0,0
+ORD0115,Arjun Deshmukh,9657027937,"House No. 370, Nehru Nagar, near Railway Station, Nagpur, 440001",440001,Nagpur,890,1,0,0,0
+ORD0116,lzwjchgcp,7397767199,"Flat 1122, Om Heights, College Road, beside Petrol Pump, Bengaluru, 560001",560001,Bengaluru,1590,0,0,1,0
+ORD0117,Lakshmi Joshi,390198179,"Nehru Nagar, Bengaluru, 700001",700001,Bengaluru,1420,6,0,0,0
+ORD0118,Arjun Das,6155699023,"call kar lena, Hyderabad, 600001",600001,Hyderabad,1000,6,2,0,1
+ORD0119,Aarav Das,8384215031,"House No. 364, MG Road, bus stand ke samne, Nanded, 431601",431601,Nanded,440,1,0,0,0
+ORD0120,Rahul Joshi,6385854249,"House No. 226, Station Road, mandir ke paas, Hyderabad, 500001",500001,Hyderabad,2660,2,0,0,0
+ORD0121,Rahul Das,7294562557,"House No. 411, College Road, kirana dukaan ke upar, Bengaluru, 560001",560001,Bengaluru,470,0,0,1,1
+ORD0122,Anita Chavan,7219719975,"Plot 303, B Wing, Main Bazaar, behind SBI Bank, Ahmedabad, 380001",380001,Ahmedabad,4050,0,0,1,0
+ORD0123,cbwpfmbkr,9519098624,"House No. 450, Civil Lines, near Railway Station, Hyderabad, 500001",500001,Hyderabad,880,2,0,0,0
+ORD0124,Vikram Kulkarni,9532690973,"Flat 969, Om Heights, Gandhi Nagar, Ahmedabad, 380001",380001,Ahmedabad,400,4,0,0,0
+ORD0125,mxlctxhxc,9879565442,"Lucknow, 226001",226001,Lucknow,3270,2,1,0,1
+ORD0126,Ritu Pawar,7950410276,"Plot 386, A Wing, Main Bazaar, near Railway Station, Bengaluru, 560001",560001,Bengaluru,540,0,0,1,1
+ORD0127,Aarav Kulkarni,7938525800,"Flat 902, Sai Heights, Lake Town, Chennai, 600001",600001,Chennai,2660,0,0,1,0
+ORD0128,Rohan Bisht,9650442717,"House No. 355, Civil Lines, behind SBI Bank, Nagpur, 440001",440001,Nagpur,1510,4,0,0,1
+ORD0129,Arjun Khan,6985546015,"Flat 107, Sai Heights, Station Road, opp. Government School, Nanded, 431601",431601,Nanded,1290,5,0,0,0
+ORD0130,mfszh,6027079032,"call kar lena, Nagpur, 440001",440001,Nagpur,1980,1,0,0,1
+ORD0131,dbbhdxmr,7739021962,"House No. 388, Main Bazaar, Delhi, 500001",500001,Delhi,2400,6,0,0,0
+ORD0132,whhbt,543645970,"call kar lena, Delhi, 110001",110001,Delhi,350,1,0,0,1
+ORD0133,Kavita Mehta,20904217,"Civil Lines, Kolkata, 500001",500001,Kolkata,1410,0,0,1,0
+ORD0134,Anjali Khan,6666666666,"House No. 376, Nehru Nagar, near Hanuman Mandir, Mumbai, 400001",400001,Mumbai,2630,1,0,0,1
+ORD0135,Shreya Patel,7195085016,"Plot 152, C Wing, Main Bazaar, beside Petrol Pump, Kolkata, 700001",700001,Kolkata,3790,1,0,0,0
+ORD0136,Neha Khan,8888888888,"Delhi, 110001",110001,Delhi,1930,0,0,1,1
+ORD0137,Vikram Gupta,4988774924,"Flat 803, Om Heights, Civil Lines, Hyderabad, 500001",500001,Hyderabad,2580,9,0,0,0
+ORD0138,Amit Pawar,3749297517,"Plot 394, B Wing, Gandhi Nagar, chowk se left wala makan, Chennai, 600001",600001,Chennai,1950,0,0,1,1
+ORD0139,Manish Pawar,4265650455,"Ahmedabad, 380001",380001,Ahmedabad,1420,0,0,1,0
+ORD0140,Amit Reddy,9049478730,"Jaipur, 302001",302001,Jaipur,880,0,0,1,0
+ORD0141,rpcmmvd,8290257252,"Ring Road, Delhi, 110001",110001,Delhi,2410,5,1,0,1
+ORD0142,Amit Chavan,71120754,"Hyderabad, 500001",500001,Hyderabad,1110,4,1,0,0
+ORD0143,Anita Sheikh,8955289389,"Plot 106, A Wing, Ring Road, near City Mall, Delhi, 110001",110001,Delhi,1560,3,0,0,0
+ORD0144,Anita Chavan,8888888888,"address yahi hai, Kolkata, 700001",700001,Kolkata,1460,0,0,1,0
+ORD0145,Farhan Bisht,9136749946,"House No. 87, Station Road, bus stand ke samne, Nanded, 431601",431601,Nanded,1350,10,1,0,0
+ORD0146,Ritu Iyer,6028427624,"House No. 221, Station Road, kirana dukaan ke upar, Jaipur, 302001",302001,Jaipur,1490,3,0,0,0
+ORD0147,Varun Kulkarni,6141520850,"Flat 216, Om Heights, Civil Lines, bus stand ke samne, Pune, 411001",411001,Pune,1720,7,0,0,0
+ORD0148,Divya Pawar,6987635148,"House No. 48, Ring Road, Lucknow, 226001",226001,Lucknow,4270,3,0,0,0
+ORD0149,Aarav Gupta,9442493631,"Plot 211, A Wing, Civil Lines, Chennai, 600001",600001,Chennai,470,2,0,0,1
+ORD0150,Arjun Mehta,6898471391,"House No. 204, Gandhi Nagar, Pune, 411001",411001,Pune,500,5,0,0,1
+ORD0151,Anita Gupta,8183760644,"Flat 591, Sai Heights, MG Road, behind SBI Bank, Mumbai, 400001",400001,Mumbai,4000,7,0,0,0
+ORD0152,Farhan Sheikh,7382965772,"Flat 743, Om Heights, Shivaji Chowk, Bengaluru, 560001",560001,Bengaluru,1130,6,0,0,1
+ORD0153,bmlkzs,9626393436,"address yahi hai, Nagpur, 440001",440001,Nagpur,6000,2,0,0,0
+ORD0154,Anita Reddy,8862415027,"Jaipur, 560001",560001,Jaipur,3240,8,0,0,0
+ORD0155,Ritu Iyer,5939089261,"ghar ke paas aa jana, Bengaluru, 110001",110001,Bengaluru,1200,1,0,0,0
+ORD0156,Karan Das,9492515837,"House No. 146, Gandhi Nagar, Pune, 500001",500001,Pune,3910,0,0,1,1
+ORD0157,Neha Reddy,6081866179,"Plot 66, C Wing, Lake Town, beside Petrol Pump, Ahmedabad, 380001",380001,Ahmedabad,2890,5,1,0,0
+ORD0158,Rohan Das,9412203103,"Plot 445, B Wing, Ring Road, beside Petrol Pump, Mumbai, 400001",400001,Mumbai,1780,4,0,0,0
+ORD0159,Arjun Pawar,9789973080,"Plot 213, C Wing, College Road, behind SBI Bank, Nanded, 431601",431601,Nanded,2580,0,0,1,0
+ORD0160,Ritu Joshi,6722329716,"Plot 408, A Wing, College Road, behind SBI Bank, Pune, 411001",411001,Pune,640,0,0,1,0
+ORD0161,jphms,9918081,"Delhi, 110001",110001,Delhi,5620,3,2,0,1
+ORD0162,Priya Singh,6811556260,"Plot 437, B Wing, Nehru Nagar, near Hanuman Mandir, Pune, 411001",411001,Pune,2250,1,0,0,0
+ORD0163,Kiran Joshi,9999999999,"Jaipur, 302001",302001,Jaipur,850,0,0,1,0
+ORD0164,Farhan Sheikh,6753998935,"Station Road, Chennai, 600001",600001,Chennai,1810,5,1,0,1
+ORD0165,Sneha Bisht,881377028,"House No. 74, Nehru Nagar, Pune, 411001",411001,Pune,2880,1,0,0,0
+ORD0166,Lakshmi Sharma,9636580741,"Flat 406, Om Heights, College Road, chowk se left wala makan, Lucknow, 226001",226001,Lucknow,3050,6,0,0,0
+ORD0167,Farhan Deshmukh,6824224124,"address yahi hai, Pune, 400001",400001,Pune,2280,0,0,1,0
+ORD0168,Divya Pawar,9718325823,"Gandhi Nagar, Jaipur, 302001",302001,Jaipur,1030,1,0,0,0
+ORD0169,Amit Sharma,9435537950,"Flat 752, Om Heights, Ring Road, near Railway Station, Chennai, 600001",600001,Chennai,2240,1,1,0,0
+ORD0170,Lakshmi Bisht,6943375047,"Plot 5, B Wing, Shivaji Chowk, near Railway Station, Mumbai, 400001",400001,Mumbai,2090,0,0,1,0
+ORD0171,Priya Gupta,6566418775,"Flat 1248, Sai Heights, Nehru Nagar, kirana dukaan ke upar, Hyderabad, 500001",500001,Hyderabad,3030,0,0,1,1
+ORD0172,Meera Bisht,7777777777,"Plot 243, A Wing, Shivaji Chowk, Nagpur, 440001",440001,Nagpur,1050,5,3,0,0
+ORD0173,Nikhil Nair,6785931109,"Pune, 411001",411001,Pune,1010,1,0,0,1
+ORD0174,Manish Patel,9959959465,"Plot 103, B Wing, Shivaji Chowk, kirana dukaan ke upar, Jaipur, 302001",302001,Jaipur,1890,8,0,0,0
+ORD0175,Rahul Iyer,9999999999,"Flat 858, Sai Heights, Lake Town, beside Petrol Pump, Delhi, 110001",110001,Delhi,4150,0,0,1,1
+ORD0176,Kiran Nair,8877749690,"House No. 452, Nehru Nagar, opp. Bus Stand, Nagpur, 440001",440001,Nagpur,2650,2,0,0,0
+ORD0177,Arjun Reddy,8311150835,"House No. 184, Station Road, beside Petrol Pump, Chennai, 600001",600001,Chennai,1430,6,0,0,1
+ORD0178,Deepak Sharma,9377805292,"House No. 240, College Road, bus stand ke samne, Ahmedabad, 380001",380001,Ahmedabad,1030,4,0,0,0
+ORD0179,Pooja Mishra,7097023164,"ghar ke paas aa jana, Kolkata, 700001",700001,Kolkata,3140,0,0,1,1
+ORD0180,Kiran Chavan,7859777901,"Plot 104, B Wing, MG Road, kirana dukaan ke upar, Lucknow, 226001",226001,Lucknow,790,0,0,1,0
+ORD0181,Vikram Iyer,6701765636,"Flat 768, Sai Heights, Station Road, behind SBI Bank, Delhi, 110001",110001,Delhi,790,1,0,0,1
+ORD0182,Neha Gupta,6647090063,"call kar lena, Chennai, 411001",411001,Chennai,3760,0,0,1,1
+ORD0183,Sneha Pawar,8950136497,"House No. 162, MG Road, near City Mall, Mumbai, 400001",400001,Mumbai,2010,8,4,0,0
+ORD0184,Arjun Mehta,3245086403,"House No. 105, MG Road, Bengaluru, 560001",560001,Bengaluru,2190,0,0,1,0
+ORD0185,Rohan Reddy,7362934497,"Plot 41, B Wing, Main Bazaar, Hyderabad, 500001",500001,Hyderabad,820,3,0,0,1
+ORD0186,Aditya Iyer,9665674916,"House No. 98, MG Road, near Railway Station, Kolkata, 700001",700001,Kolkata,1670,4,0,0,0
+ORD0187,Suresh Pawar,9691836264,"House No. 340, Gandhi Nagar, near Railway Station, Lucknow, 226001",226001,Lucknow,3180,2,0,0,1
+ORD0188,Sneha Reddy,7346791214,"Flat 536, Shree Heights, College Road, Nanded, 431601",431601,Nanded,1660,0,0,1,1
+ORD0189,Meera Gupta,6076209184,"House No. 341, Main Bazaar, school ke peeche wala ghar, Hyderabad, 500001",500001,Hyderabad,7350,4,0,0,0
+ORD0190,Lakshmi Sharma,2717833321,"Flat 279, Sai Heights, Gandhi Nagar, beside Petrol Pump, Jaipur, 302001",302001,Jaipur,600,0,0,1,0
+ORD0191,Aarav Joshi,6593195256,"Lake Town, Hyderabad, 500001",500001,Hyderabad,480,0,0,1,1
+ORD0192,Meera Deshmukh,7746052330,"Flat 353, Sai Heights, Lake Town, near Railway Station, Nagpur, 440001",440001,Nagpur,1350,5,0,0,0
+ORD0193,Suresh Mehta,7662015720,"Plot 384, A Wing, Shivaji Chowk, opp. Government School, Hyderabad, 500001",500001,Hyderabad,1050,9,0,0,0
+ORD0194,Suresh Sheikh,8182606888,"Plot 197, C Wing, College Road, beside Petrol Pump, Chennai, 600001",600001,Chennai,2480,6,0,0,0
+ORD0195,Varun Nair,8988310303,"Flat 1012, Shree Heights, Lake Town, near Railway Station, Hyderabad, 500001",500001,Hyderabad,2380,4,0,0,0
+ORD0196,Rahul Rao,4181861,"MG Road, Pune, 411001",411001,Pune,4220,6,4,0,0
+ORD0197,Imran Rao,8082226940,"Flat 925, Sai Heights, Nehru Nagar, Nagpur, 440001",440001,Nagpur,3260,2,0,0,0
+ORD0198,Shreya Nair,6666666666,"Flat 1155, Om Heights, Gandhi Nagar, Mumbai, 400001",400001,Mumbai,2190,5,0,0,0
+ORD0199,Deepak Deshmukh,6509754510,"Plot 476, A Wing, Nehru Nagar, beside Petrol Pump, Hyderabad, 500001",500001,Hyderabad,1990,1,0,0,0
+ORD0200,Suresh Sharma,7568621102,"Plot 102, B Wing, College Road, kirana dukaan ke upar, Pune, 411001",411001,Pune,1260,2,0,0,0
+ORD0201,Lakshmi Gupta,7260931066,"address yahi hai, Lucknow, 226001",226001,Lucknow,1280,0,0,1,1
+ORD0202,Nikhil Nair,8343961129,"House No. 442, Gandhi Nagar, behind SBI Bank, Delhi, 110001",110001,Delhi,1660,0,0,1,0
+ORD0203,Suresh Verma,1903678812,"Plot 477, A Wing, Nehru Nagar, near Railway Station, Ahmedabad, 380001",380001,Ahmedabad,3490,2,0,0,0
+ORD0204,Anjali Reddy,1842694500,"Flat 103, Om Heights, Shivaji Chowk, chowk se left wala makan, Bengaluru, 560001",560001,Bengaluru,660,0,0,1,0
+ORD0205,Divya Gupta,404226931,"Plot 236, A Wing, Gandhi Nagar, kirana dukaan ke upar, Delhi, 110001",110001,Delhi,2070,4,0,0,0
+ORD0206,Farhan Verma,6303662543,"House No. 53, Nehru Nagar, opp. Government School, Chennai, 600001",600001,Chennai,6660,5,1,0,0
+ORD0207,Kavita Verma,9711964215,"Civil Lines, Bengaluru, 560001",560001,Bengaluru,1250,3,0,0,0
+ORD0208,Sneha Singh,72863330,"Mumbai, 400001",400001,Mumbai,5180,0,0,1,1
+ORD0209,swlxvmkr,6412009282,"Chennai, 600001",600001,Chennai,4120,2,1,0,1
+ORD0210,Sanjay Das,7830341990,"Flat 234, Shree Heights, Gandhi Nagar, opp. Government School, Kolkata, 700001",700001,Kolkata,1380,0,0,1,0
+ORD0211,Anjali Nair,6666666666,"call kar lena, Lucknow, 226001",226001,Lucknow,1380,4,2,0,1
+ORD0212,Manish Reddy,8214955112,"address yahi hai, Chennai, 600001",600001,Chennai,1260,9,3,0,0
+ORD0213,Aditya Verma,9157787112,"ghar ke paas aa jana, Delhi, 110001",110001,Delhi,660,1,0,0,0
+ORD0214,Divya Mehta,6476834201,"ghar ke paas aa jana, Mumbai, 400001",400001,Mumbai,990,2,0,0,1
+ORD0215,Rohan Nair,8164807279,"Plot 8, A Wing, Gandhi Nagar, Nanded, 431601",431601,Nanded,7570,3,0,0,0
+ORD0216,Sanjay Patel,6096179817,"Flat 1371, Shree Heights, Main Bazaar, opp. Government School, Lucknow, 226001",226001,Lucknow,1900,7,0,0,0
+ORD0217,Nikhil Kulkarni,7963863960,"Plot 405, C Wing, Civil Lines, beside Petrol Pump, Mumbai, 500001",500001,Mumbai,510,0,0,1,1
+ORD0218,qlcldg,602752334,"Delhi, 400001",400001,Delhi,850,4,1,0,1
+ORD0219,Amit Gupta,6808823513,"Flat 425, Om Heights, Ring Road, near City Mall, Kolkata, 700001",700001,Kolkata,1390,0,0,1,0
+ORD0220,Pooja Bisht,7955172084,"Plot 217, B Wing, Ring Road, beside Petrol Pump, Hyderabad, 500001",500001,Hyderabad,1720,4,1,0,0
+ORD0221,Kavita Bisht,8330770461,"Main Bazaar, Nagpur, 431601",431601,Nagpur,850,0,0,1,1
+ORD0222,Varun Kulkarni,6591030021,"College Road, Jaipur, 302001",302001,Jaipur,1570,0,0,1,1
+ORD0223,Farhan Das,7777777777,"Bengaluru, 560001",560001,Bengaluru,1490,2,0,0,1
+ORD0224,Farhan Joshi,8679836314,"ghar ke paas aa jana, Kolkata, 700001",700001,Kolkata,2930,4,0,0,1
+ORD0225,Rahul Pawar,9103131009,"House No. 97, Main Bazaar, chowk se left wala makan, Pune, 411001",411001,Pune,1770,0,0,1,0
+ORD0226,Ritu Gupta,8024120957,"Plot 96, A Wing, Civil Lines, near Railway Station, Nanded, 431601",431601,Nanded,1930,1,0,0,0
+ORD0227,Rahul Nair,9325703965,"Flat 653, Om Heights, Ring Road, near Railway Station, Kolkata, 700001",700001,Kolkata,900,2,1,0,0
+ORD0228,Anita Sharma,6349107406,"Flat 722, Sai Heights, Nehru Nagar, school ke peeche wala ghar, Nagpur, 431601",431601,Nagpur,17470,0,0,1,0
+ORD0229,Anita Kulkarni,7441497826,"House No. 72, Shivaji Chowk, Kolkata, 700001",700001,Kolkata,610,0,0,1,0
+ORD0230,Nikhil Mishra,8159149750,"Flat 1048, Om Heights, Main Bazaar, near City Mall, Lucknow, 226001",226001,Lucknow,2310,1,0,0,1
+ORD0231,Farhan Chavan,8888888888,"Flat 477, Shree Heights, Main Bazaar, Mumbai, 400001",400001,Mumbai,1260,4,0,0,0
+ORD0232,Imran Singh,6258835868,"Flat 827, Shree Heights, Ring Road, near Railway Station, Lucknow, 226001",226001,Lucknow,1440,5,0,0,0
+ORD0233,Deepak Khan,7126610941,"Flat 1076, Sai Heights, Station Road, opp. Government School, Bengaluru, 560001",560001,Bengaluru,1780,2,0,0,0
+ORD0234,Kiran Pawar,8888888888,"Flat 525, Om Heights, Nehru Nagar, Pune, 411001",411001,Pune,1020,6,0,0,1
+ORD0235,Nikhil Bisht,7502385037,"Flat 639, Om Heights, Ring Road, school ke peeche wala ghar, Jaipur, 302001",302001,Jaipur,3090,5,0,0,0
+ORD0236,Deepak Pawar,3356033190,"Flat 337, Sai Heights, Main Bazaar, chowk se left wala makan, Mumbai, 400001",400001,Mumbai,1950,10,1,0,0
+ORD0237,Rohan Singh,9999999999,"address yahi hai, Nanded, 431601",431601,Nanded,1310,3,0,0,1
+ORD0238,Aditya Joshi,7059660186,"Plot 14, B Wing, Ring Road, behind SBI Bank, Nagpur, 440001",440001,Nagpur,1340,8,0,0,0
+ORD0239,Rahul Chavan,9836091498,"Flat 136, Sai Heights, Gandhi Nagar, mandir ke paas, Kolkata, 700001",700001,Kolkata,1640,0,0,1,0
+ORD0240,Arjun Bisht,6335956164,"House No. 23, Ring Road, chowk se left wala makan, Nagpur, 440001",440001,Nagpur,830,2,0,0,0
+ORD0241,Rohan Sheikh,9818097887,"Plot 333, A Wing, Station Road, Pune, 411001",411001,Pune,1580,0,0,1,0
+ORD0242,Amit Sheikh,7944551166,"House No. 474, Nehru Nagar, near Railway Station, Pune, 411001",411001,Pune,310,7,0,0,0
+ORD0243,Aarav Sheikh,9764722981,"Plot 316, A Wing, Station Road, school ke peeche wala ghar, Kolkata, 700001",700001,Kolkata,1660,5,0,0,0
+ORD0244,Kiran Patel,5134213882,"Flat 447, Sai Heights, College Road, Kolkata, 700001",700001,Kolkata,2110,3,1,0,1
+ORD0245,Vikram Das,8380032963,"Flat 252, Om Heights, Nehru Nagar, near City Mall, Jaipur, 302001",302001,Jaipur,2310,0,0,1,0
+ORD0246,Manish Mehta,8131467536,"Flat 1104, Om Heights, Lake Town, behind SBI Bank, Nagpur, 440001",440001,Nagpur,680,2,0,0,0
+ORD0247,Lakshmi Mehta,6995298006,"Flat 442, Om Heights, Shivaji Chowk, Mumbai, 400001",400001,Mumbai,2380,5,0,0,0
+ORD0248,Varun Joshi,9008921963,"Plot 206, B Wing, Gandhi Nagar, near City Mall, Chennai, 600001",600001,Chennai,890,3,0,0,1
+ORD0249,Shreya Das,8237931,"Flat 781, Shree Heights, Station Road, Ahmedabad, 380001",380001,Ahmedabad,3920,6,1,0,0
+ORD0250,Kiran Reddy,9286604164,"House No. 225, Station Road, opp. Bus Stand, Mumbai, 400001",400001,Mumbai,1070,4,0,0,0
+ORD0251,Aditya Reddy,8034469459,"Flat 1318, Shree Heights, MG Road, chowk se left wala makan, Jaipur, 302001",302001,Jaipur,2200,4,0,0,0
+ORD0252,Anita Nair,9667548581,"Flat 1067, Sai Heights, College Road, mandir ke paas, Mumbai, 400001",400001,Mumbai,1380,8,0,0,0
+ORD0253,Ritu Pawar,9044090797,"Flat 127, Om Heights, Lake Town, school ke peeche wala ghar, Delhi, 110001",110001,Delhi,2060,1,1,0,0
+ORD0254,pfnsxdxsd,6666666666,"call kar lena, Jaipur, 600001",600001,Jaipur,6160,0,0,1,1
+ORD0255,Sanjay Joshi,9209628936,"House No. 226, Lake Town, behind SBI Bank, Chennai, 600001",600001,Chennai,1240,0,0,1,0
+ORD0256,Deepak Verma,2782079799,"House No. 244, Civil Lines, opp. Bus Stand, Nagpur, 440001",440001,Nagpur,1260,2,0,0,0
+ORD0257,Rahul Deshmukh,2576270232,"Plot 67, A Wing, Civil Lines, Lucknow, 226001",226001,Lucknow,1680,0,0,1,0
+ORD0258,Meera Verma,6392355580,"Flat 1194, Shree Heights, Main Bazaar, Bengaluru, 560001",560001,Bengaluru,2440,4,0,0,0
+ORD0259,Ritu Mehta,9604641978,"address yahi hai, Mumbai, 500001",500001,Mumbai,1500,9,2,0,0
+ORD0260,Lakshmi Bisht,7181227645,"Ahmedabad, 431601",431601,Ahmedabad,1660,0,0,1,0
+ORD0261,Aarav Kulkarni,7480962440,"Flat 541, Sai Heights, Civil Lines, Hyderabad, 500001",500001,Hyderabad,1290,2,0,0,1
+ORD0262,Manish Chavan,6785138544,"Flat 624, Sai Heights, Gandhi Nagar, Bengaluru, 560001",560001,Bengaluru,1020,0,0,1,1
+ORD0263,Pooja Chavan,8158886367,"House No. 282, Main Bazaar, chowk se left wala makan, Nanded, 431601",431601,Nanded,2410,0,0,1,1
+ORD0264,Varun Gupta,1509688327,"Gandhi Nagar, Lucknow, 226001",226001,Lucknow,1290,0,0,1,0
+ORD0265,Priya Joshi,1648198077,"Delhi, 400001",400001,Delhi,1660,6,3,0,1
+ORD0266,Lakshmi Deshmukh,7284035954,"Chennai, 600001",600001,Chennai,930,2,0,0,1
+ORD0267,Vikram Bisht,9276015343,"House No. 161, Nehru Nagar, near Hanuman Mandir, Lucknow, 226001",226001,Lucknow,2870,6,0,0,0
+ORD0268,Nikhil Das,6312840333,"House No. 117, College Road, behind SBI Bank, Nanded, 431601",431601,Nanded,970,3,0,0,0
+ORD0269,Kavita Das,3835488471,"House No. 324, Gandhi Nagar, behind SBI Bank, Lucknow, 226001",226001,Lucknow,2780,0,0,1,0
+ORD0270,Deepak Rao,9964347452,"Plot 99, A Wing, Main Bazaar, opp. Bus Stand, Lucknow, 226001",226001,Lucknow,960,2,0,0,0
+ORD0271,Imran Mehta,9067349960,"House No. 226, Lake Town, school ke peeche wala ghar, Hyderabad, 500001",500001,Hyderabad,3090,2,0,0,0
+ORD0272,Deepak Sharma,7257375534,"Delhi, 110001",110001,Delhi,590,0,0,1,0
+ORD0273,Pooja Sharma,7512957860,"Plot 98, B Wing, Station Road, near Hanuman Mandir, Ahmedabad, 380001",380001,Ahmedabad,3180,2,1,0,0
+ORD0274,Deepak Nair,8335027160,"Flat 514, Sai Heights, Shivaji Chowk, Bengaluru, 560001",560001,Bengaluru,1330,3,0,0,0
+ORD0275,Kavita Sheikh,8316704502,"House No. 52, Civil Lines, mandir ke paas, Pune, 411001",411001,Pune,1110,0,0,1,0
+ORD0276,Kavita Deshmukh,8070260869,"Plot 207, B Wing, Civil Lines, near City Mall, Delhi, 110001",110001,Delhi,1680,0,0,1,0
+ORD0277,Manish Sheikh,6649133424,"House No. 113, Nehru Nagar, opp. Bus Stand, Lucknow, 226001",226001,Lucknow,1010,4,0,0,0
+ORD0278,Neha Kulkarni,7457871584,"Flat 673, Om Heights, Nehru Nagar, behind SBI Bank, Lucknow, 226001",226001,Lucknow,1510,9,0,0,0
+ORD0279,Divya Das,7896340646,"Flat 1401, Om Heights, Station Road, opp. Bus Stand, Jaipur, 302001",302001,Jaipur,2490,1,0,0,0
+ORD0280,Sneha Pawar,6184819737,"House No. 300, Gandhi Nagar, school ke peeche wala ghar, Chennai, 600001",600001,Chennai,2780,3,1,0,0
+ORD0281,Farhan Reddy,8510173973,"Plot 376, C Wing, Lake Town, near Hanuman Mandir, Chennai, 600001",600001,Chennai,1880,0,0,1,0
+ORD0282,Aarav Nair,9999999999,"Flat 1171, Shree Heights, College Road, opp. Government School, Pune, 411001",411001,Pune,1940,1,0,0,1
+ORD0283,Rohan Reddy,7541165972,"Kolkata, 700001",700001,Kolkata,1910,3,0,0,1
+ORD0284,Sanjay Nair,7824073333,"Flat 269, Sai Heights, Lake Town, near Hanuman Mandir, Pune, 411001",411001,Pune,1140,0,0,1,0
+ORD0285,wkslxcs,921878519,"Delhi, 110001",110001,Delhi,1700,3,1,0,0
+ORD0286,Shreya Deshmukh,8911918623,"House No. 349, Ring Road, chowk se left wala makan, Jaipur, 302001",302001,Jaipur,2860,1,0,0,0
+ORD0287,Pooja Sharma,6805120800,"House No. 332, Station Road, beside Petrol Pump, Hyderabad, 500001",500001,Hyderabad,720,4,1,0,0
+ORD0288,Neha Singh,7957867181,"Flat 443, Shree Heights, Gandhi Nagar, Delhi, 110001",110001,Delhi,2510,0,0,1,0
+ORD0289,Ritu Joshi,9170715879,"Plot 70, B Wing, College Road, near Hanuman Mandir, Hyderabad, 500001",500001,Hyderabad,2920,5,1,0,0
+ORD0290,Neha Verma,31403526,"call kar lena, Bengaluru, 560001",560001,Bengaluru,1230,0,0,1,1
+ORD0291,Deepak Reddy,7111271285,"House No. 6, Main Bazaar, opp. Bus Stand, Ahmedabad, 380001",380001,Ahmedabad,1620,5,0,0,0
+ORD0292,Pooja Mishra,7542573066,"Plot 393, C Wing, Shivaji Chowk, chowk se left wala makan, Ahmedabad, 380001",380001,Ahmedabad,2250,0,0,1,0
+ORD0293,Aditya Gupta,6981079649,"Plot 289, C Wing, MG Road, bus stand ke samne, Hyderabad, 400001",400001,Hyderabad,2420,4,0,0,0
+ORD0294,Amit Das,7939578654,"House No. 69, Nehru Nagar, Pune, 411001",411001,Pune,3400,0,0,1,0
+ORD0295,Aditya Patel,7759980111,"Flat 1278, Shree Heights, Gandhi Nagar, school ke peeche wala ghar, Nanded, 431601",431601,Nanded,820,1,0,0,0
+ORD0296,Aarav Das,4720957992,"Plot 59, A Wing, Gandhi Nagar, opp. Bus Stand, Nanded, 431601",431601,Nanded,450,4,0,0,1
+ORD0297,Priya Singh,7447650471,"House No. 13, College Road, Jaipur, 302001",302001,Jaipur,1020,8,1,0,0
+ORD0298,Varun Chavan,7110059129,"House No. 39, Gandhi Nagar, Delhi, 500001",500001,Delhi,2350,2,0,0,0
+ORD0299,Rahul Nair,3428931,"Nanded, 431601",431601,Nanded,1820,0,0,1,1
+ORD0300,Arjun Chavan,8888888888,"Flat 841, Om Heights, Civil Lines, near Railway Station, Pune, 302001",302001,Pune,1680,6,0,0,1
+ORD0301,Varun Pawar,9724530762,"Plot 78, A Wing, Ring Road, Nagpur, 440001",440001,Nagpur,2130,0,0,1,0
+ORD0302,Rohan Mehta,8525971075,"Flat 1327, Shree Heights, Main Bazaar, Chennai, 600001",600001,Chennai,2450,8,0,0,0
+ORD0303,Vikram Mehta,1733055978,"Plot 399, B Wing, Shivaji Chowk, Delhi, 110001",110001,Delhi,1810,2,1,0,1
+ORD0304,Varun Mehta,8397429250,"House No. 228, Civil Lines, Bengaluru, 560001",560001,Bengaluru,1990,2,0,0,0
+ORD0305,Aditya Reddy,6866281372,"Kolkata, 700001",700001,Kolkata,3760,0,0,1,1
+ORD0306,Neha Mishra,8826328094,"Hyderabad, 500001",500001,Hyderabad,3440,6,0,0,1
+ORD0307,Ritu Pawar,7537657692,"House No. 291, Lake Town, mandir ke paas, Nagpur, 440001",440001,Nagpur,1700,6,1,0,0
+ORD0308,Aarav Patel,8409712316,"House No. 16, College Road, bus stand ke samne, Delhi, 110001",110001,Delhi,610,6,0,0,0
+ORD0309,Amit Das,7556296575,"House No. 279, Gandhi Nagar, near Railway Station, Ahmedabad, 380001",380001,Ahmedabad,3880,3,0,0,0
+ORD0310,Deepak Kulkarni,8715586863,"Plot 282, C Wing, Gandhi Nagar, Jaipur, 110001",110001,Jaipur,1250,10,1,0,0
+ORD0311,Ritu Verma,9990707550,"House No. 154, Civil Lines, kirana dukaan ke upar, Mumbai, 400001",400001,Mumbai,2850,5,0,0,0
+ORD0312,Manish Joshi,8968049187,"Flat 158, Om Heights, Gandhi Nagar, beside Petrol Pump, Nanded, 431601",431601,Nanded,2900,1,0,0,0
+ORD0313,Priya Reddy,6775608581,"Gandhi Nagar, Delhi, 110001",110001,Delhi,980,5,1,0,0
+ORD0314,Imran Pawar,7733777312,"Flat 119, Sai Heights, Lake Town, opp. Bus Stand, Kolkata, 700001",700001,Kolkata,1160,1,0,0,0
+ORD0315,Rahul Singh,7984716906,"Flat 1144, Sai Heights, College Road, opp. Government School, Hyderabad, 500001",500001,Hyderabad,1310,1,0,0,0
+ORD0316,Shreya Kulkarni,8393543586,"Plot 138, C Wing, Lake Town, behind SBI Bank, Jaipur, 302001",302001,Jaipur,1100,1,0,0,0
+ORD0317,Karan Sharma,9852491416,"call kar lena, Nagpur, 440001",440001,Nagpur,1860,0,0,1,0
+ORD0318,cbfnzlmrk,9999999999,"Mumbai, 560001",560001,Mumbai,3360,0,0,1,1
+ORD0319,Rahul Kulkarni,6346996733,"House No. 236, Ring Road, bus stand ke samne, Pune, 411001",411001,Pune,880,3,0,0,0
+ORD0320,Ritu Kulkarni,1931706955,"Pune, 700001",700001,Pune,2310,7,5,0,1
+ORD0321,Neha Deshmukh,7911142817,"Bengaluru, 560001",560001,Bengaluru,2380,0,0,1,1
+ORD0322,Kiran Mishra,9204787688,"Hyderabad, 500001",500001,Hyderabad,600,4,0,0,1
+ORD0323,Karan Kulkarni,7603214505,"House No. 239, College Road, Chennai, 600001",600001,Chennai,1140,0,0,1,0
+ORD0324,Meera Nair,6898126574,"House No. 265, Ring Road, near Hanuman Mandir, Kolkata, 700001",700001,Kolkata,1890,0,0,1,0
+ORD0325,Divya Das,8582984933,"Flat 863, Sai Heights, Civil Lines, behind SBI Bank, Delhi, 110001",110001,Delhi,2530,0,0,1,0
+ORD0326,ttqxjq,66267055,"Delhi, 110001",110001,Delhi,1160,0,0,1,0
+ORD0327,Shreya Mishra,6090326714,"House No. 293, Station Road, behind SBI Bank, Nanded, 431601",431601,Nanded,1200,0,0,1,0
+ORD0328,Amit Singh,9220109121,"Nagpur, 440001",440001,Nagpur,7410,2,2,0,1
+ORD0329,Arjun Singh,8659202461,"Civil Lines, Ahmedabad, 380001",380001,Ahmedabad,2500,0,0,1,1
+ORD0330,Imran Khan,9984870450,"Flat 1354, Shree Heights, Ring Road, near Railway Station, Nanded, 431601",431601,Nanded,2870,7,0,0,0
+ORD0331,Rohan Sharma,7884136852,"Nagpur, 440001",440001,Nagpur,5000,1,0,0,1
+ORD0332,Sanjay Khan,8152638409,"Flat 351, Sai Heights, Nehru Nagar, behind SBI Bank, Bengaluru, 560001",560001,Bengaluru,1710,1,0,0,0
+ORD0333,Aarav Rao,9655300730,"College Road, Hyderabad, 500001",500001,Hyderabad,4340,3,0,0,1
+ORD0334,Varun Iyer,8600452128,"Plot 436, C Wing, Main Bazaar, near Hanuman Mandir, Chennai, 600001",600001,Chennai,1550,1,0,0,0
+ORD0335,qwflhxw,8402119017,"address yahi hai, Chennai, 380001",380001,Chennai,10570,2,2,0,1
+ORD0336,Deepak Reddy,7916497016,"Pune, 226001",226001,Pune,2150,4,1,0,1
+ORD0337,Sanjay Patel,7774604067,"Plot 228, A Wing, Shivaji Chowk, school ke peeche wala ghar, Jaipur, 302001",302001,Jaipur,1440,3,0,0,0
+ORD0338,Nikhil Mishra,9019134438,"Flat 303, Sai Heights, Civil Lines, beside Petrol Pump, Jaipur, 302001",302001,Jaipur,1380,4,1,0,0
+ORD0339,Rohan Chavan,7680119236,"Plot 183, C Wing, College Road, Kolkata, 411001",411001,Kolkata,310,10,3,0,0
+ORD0340,Anjali Patel,4820190432,"House No. 295, Lake Town, Kolkata, 700001",700001,Kolkata,3770,1,1,0,1
+ORD0341,Vikram Bisht,2989376297,"Plot 453, C Wing, Nehru Nagar, beside Petrol Pump, Jaipur, 302001",302001,Jaipur,1390,0,0,1,1
+ORD0342,Rohan Singh,6445822067,"House No. 279, Station Road, behind SBI Bank, Bengaluru, 560001",560001,Bengaluru,2290,2,0,0,0
+ORD0343,Meera Joshi,8090255618,"Flat 302, Sai Heights, Shivaji Chowk, Nagpur, 440001",440001,Nagpur,4130,0,0,1,0
+ORD0344,Karan Patel,7483550542,"Flat 1254, Shree Heights, Gandhi Nagar, Nagpur, 440001",440001,Nagpur,2750,1,0,0,0
+ORD0345,Imran Joshi,9432126942,"Flat 875, Om Heights, Shivaji Chowk, beside Petrol Pump, Ahmedabad, 380001",380001,Ahmedabad,660,1,0,0,0
+ORD0346,Neha Gupta,8644898803,"Nagpur, 302001",302001,Nagpur,970,3,0,0,0
+ORD0347,Rahul Bisht,7732653060,"House No. 64, Nehru Nagar, opp. Bus Stand, Nanded, 431601",431601,Nanded,5110,3,0,0,0
+ORD0348,Sanjay Iyer,365952014,"Nagpur, 440001",440001,Nagpur,2580,4,0,0,0
+ORD0349,qgsdn,1030835669,"Flat 195, Om Heights, Main Bazaar, near City Mall, Kolkata, 700001",700001,Kolkata,1640,1,0,0,0
+ORD0350,Manish Sharma,7603359101,"Plot 407, A Wing, Nehru Nagar, bus stand ke samne, Mumbai, 400001",400001,Mumbai,3270,1,0,0,0
+ORD0351,mxzjhjfhk,8969325914,"House No. 347, College Road, opp. Bus Stand, Lucknow, 226001",226001,Lucknow,4370,0,0,1,0
+ORD0352,Varun Singh,1561299650,"call kar lena, Nagpur, 440001",440001,Nagpur,950,5,0,0,1
+ORD0353,Farhan Nair,9966101683,"Plot 140, A Wing, MG Road, opp. Bus Stand, Chennai, 600001",600001,Chennai,1940,2,0,0,0
+ORD0354,Deepak Das,9266292508,"House No. 227, Ring Road, Nagpur, 440001",440001,Nagpur,1680,6,1,0,0
+ORD0355,Pooja Mishra,8449029502,"Flat 807, Sai Heights, College Road, bus stand ke samne, Nagpur, 440001",440001,Nagpur,2040,0,0,1,0
+ORD0356,Arjun Kulkarni,9363831828,"Flat 797, Om Heights, Gandhi Nagar, opp. Government School, Bengaluru, 560001",560001,Bengaluru,3150,0,0,1,0
+ORD0357,Geeta Chavan,7235521650,"House No. 193, Nehru Nagar, Kolkata, 700001",700001,Kolkata,3210,5,1,0,0
+ORD0358,Geeta Mishra,8959881145,"Plot 369, B Wing, Ring Road, behind SBI Bank, Nanded, 431601",431601,Nanded,890,6,0,0,0
+ORD0359,Varun Rao,8806235040,"Flat 502, Sai Heights, Civil Lines, near City Mall, Bengaluru, 560001",560001,Bengaluru,1320,2,0,0,0
+ORD0360,Arjun Verma,8624152857,"Plot 201, A Wing, Shivaji Chowk, beside Petrol Pump, Nagpur, 440001",440001,Nagpur,1240,0,0,1,0
+ORD0361,Anita Iyer,8430349189,"House No. 287, Civil Lines, kirana dukaan ke upar, Pune, 411001",411001,Pune,1710,4,0,0,1
+ORD0362,Geeta Patel,6052769819,"House No. 357, Station Road, Mumbai, 400001",400001,Mumbai,5140,6,1,0,0
+ORD0363,Aditya Sharma,8282491165,"Flat 1305, Sai Heights, Nehru Nagar, opp. Government School, Nanded, 431601",431601,Nanded,1140,1,0,0,0
+ORD0364,Deepak Deshmukh,7677462025,"Pune, 411001",411001,Pune,790,2,0,0,1
+ORD0365,Deepak Rao,9681722577,"House No. 238, Civil Lines, Hyderabad, 500001",500001,Hyderabad,1350,2,0,0,1
+ORD0366,Farhan Sheikh,7299936216,"MG Road, Hyderabad, 500001",500001,Hyderabad,410,0,0,1,0
+ORD0367,hcnkz,5127997029,"Mumbai, 400001",400001,Mumbai,2410,3,1,0,1
+ORD0368,Varun Sheikh,9003044361,"Flat 832, Shree Heights, Civil Lines, Kolkata, 700001",700001,Kolkata,610,0,0,1,1
+ORD0369,gfjhfs,9719126,"Mumbai, 400001",400001,Mumbai,1250,5,3,0,0
+ORD0370,Amit Singh,6408682509,"Plot 234, A Wing, Lake Town, school ke peeche wala ghar, Pune, 411001",411001,Pune,1270,2,0,0,0
+ORD0371,Aditya Patel,9423041202,"Bengaluru, 380001",380001,Bengaluru,3060,0,0,1,1
+ORD0372,Kavita Gupta,9491579554,"Plot 465, C Wing, Main Bazaar, near Railway Station, Chennai, 400001",400001,Chennai,2850,0,0,1,0
+ORD0373,Rohan Mishra,6666666666,"House No. 230, Station Road, mandir ke paas, Nanded, 431601",431601,Nanded,1000,0,0,1,0
+ORD0374,Nikhil Khan,7962746662,"House No. 288, MG Road, opp. Government School, Pune, 411001",411001,Pune,1570,6,0,0,0
+ORD0375,Rohan Chavan,6949769873,"House No. 342, Station Road, school ke peeche wala ghar, Mumbai, 400001",400001,Mumbai,1260,5,0,0,0
+ORD0376,Aditya Pawar,9821160204,"Plot 453, C Wing, Main Bazaar, bus stand ke samne, Mumbai, 400001",400001,Mumbai,1010,6,0,0,0
+ORD0377,Shreya Verma,6675712369,"Flat 124, Om Heights, Civil Lines, mandir ke paas, Lucknow, 226001",226001,Lucknow,1330,0,0,1,1
+ORD0378,Sanjay Pawar,1560783274,"Plot 61, A Wing, Lake Town, Mumbai, 400001",400001,Mumbai,1230,2,1,0,0
+ORD0379,klwqwvkzc,7259364882,"Chennai, 302001",302001,Chennai,240,1,0,0,0
+ORD0380,Neha Reddy,7045881650,"House No. 56, Shivaji Chowk, near City Mall, Bengaluru, 560001",560001,Bengaluru,770,3,0,0,0
+ORD0381,Farhan Pawar,5135926648,"ghar ke paas aa jana, Pune, 411001",411001,Pune,2250,8,1,0,0
+ORD0382,Priya Sharma,7189455906,"address yahi hai, Nanded, 226001",226001,Nanded,1210,4,1,0,1
+ORD0383,Pooja Patel,9235466226,"Plot 158, A Wing, Civil Lines, opp. Government School, Lucknow, 226001",226001,Lucknow,880,0,0,1,0
+ORD0384,xvqttwgj,84886008,"call kar lena, Bengaluru, 560001",560001,Bengaluru,1040,1,1,0,1
+ORD0385,Lakshmi Gupta,5525482421,"Kolkata, 700001",700001,Kolkata,1700,7,4,0,1
+ORD0386,Anjali Patel,9217508019,"Hyderabad, 500001",500001,Hyderabad,3660,0,0,1,1
+ORD0387,Imran Mehta,7851799378,"House No. 470, Civil Lines, Chennai, 600001",600001,Chennai,1170,0,0,1,0
+ORD0388,Anjali Gupta,9424238397,"Plot 120, C Wing, MG Road, beside Petrol Pump, Chennai, 600001",600001,Chennai,1010,1,0,0,0
+ORD0389,Sneha Sharma,9999999999,"Flat 335, Shree Heights, College Road, Mumbai, 226001",226001,Mumbai,4250,6,3,0,1
+ORD0390,Aarav Verma,9150066664,"Plot 190, C Wing, Lake Town, Ahmedabad, 380001",380001,Ahmedabad,1940,2,2,0,0
+ORD0391,Farhan Das,1838688891,"Bengaluru, 440001",440001,Bengaluru,1930,1,1,0,0
+ORD0392,Kavita Khan,8177741274,"Civil Lines, Lucknow, 226001",226001,Lucknow,1870,0,0,1,0
+ORD0393,tbxbcdq,8570568209,"call kar lena, Nanded, 431601",431601,Nanded,1320,0,0,1,1
+ORD0394,Kiran Iyer,8801195092,"Plot 479, B Wing, Nehru Nagar, mandir ke paas, Delhi, 110001",110001,Delhi,2100,4,0,0,0
+ORD0395,Rohan Joshi,447161982,"Pune, 411001",411001,Pune,2800,1,0,0,1
+ORD0396,Amit Pawar,5838425364,"call kar lena, Jaipur, 302001",302001,Jaipur,790,0,0,1,1
+ORD0397,Pooja Chavan,6117861902,"Plot 323, C Wing, Lake Town, near City Mall, Delhi, 110001",110001,Delhi,1660,1,0,0,0
+ORD0398,Lakshmi Nair,8795074071,"Plot 110, B Wing, Gandhi Nagar, near Railway Station, Nanded, 431601",431601,Nanded,1800,3,0,0,0
+ORD0399,Rahul Patel,7855359520,"Plot 49, B Wing, Shivaji Chowk, Nagpur, 440001",440001,Nagpur,3410,0,0,1,0
+ORD0400,Karan Mehta,7550325017,"Plot 298, A Wing, Civil Lines, kirana dukaan ke upar, Hyderabad, 500001",500001,Hyderabad,1250,0,0,1,0

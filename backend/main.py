@@ -1,0 +1,72 @@
+"""CODShield AI API - routes only, logic lives in scorer/parser/evaluate.
+
+Run:  uvicorn main:app --reload --port 8000
+Docs: http://localhost:8000/docs
+"""
+
+from functools import lru_cache
+from typing import Optional
+
+from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
+from pydantic import BaseModel, Field
+
+from address_parser import parse_address
+from evaluate import evaluate
+from scorer import score_order
+
+app = FastAPI(
+    title="CODShield AI",
+    description="Explainable COD RTO risk scorer with partial-prepaid conversion.",
+    version="1.0.0",
+)
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],  # demo frontend; restrict in production
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
+
+class OrderIn(BaseModel):
+    name: str = Field(..., examples=["Priya Sharma"])
+    phone: str = Field(..., examples=["9812345678"])
+    address: str = Field(
+        ..., examples=["Flat 402, Sai Heights, MG Road, near City Mall, Pune, 411001"]
+    )
+    pincode: str = Field(..., examples=["411001"])
+    city: str = Field(..., examples=["Pune"])
+    order_value: float = Field(..., gt=0, examples=[1499])
+    past_orders: int = Field(0, ge=0)
+    past_rto: int = Field(0, ge=0)
+    is_first_order: bool = False
+    cancelled_phones: Optional[list[str]] = None
+
+
+@app.get("/health")
+def health():
+    return {"status": "ok", "service": "codshield-ai"}
+
+
+@app.post("/score")
+def score(order: OrderIn):
+    data = order.model_dump()
+    # Parse first (Gemini if key present, rules fallback otherwise) so the
+    # response can show what the system understood from a messy address.
+    data["parsed_address"] = parse_address(data["address"])
+    return score_order(data, cancelled_phones=set(data.pop("cancelled_phones") or []))
+
+
+@app.post("/parse-address")
+def parse(payload: dict):
+    return parse_address(payload.get("address", ""))
+
+
+@lru_cache(maxsize=1)
+def _evaluation():
+    return evaluate()
+
+
+@app.get("/evaluation")
+def evaluation():
+    return _evaluation()
