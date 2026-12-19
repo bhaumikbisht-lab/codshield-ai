@@ -160,13 +160,25 @@ export default function App() {
 
   return (
     <div className="page">
-      <header>
-        <h1>🛡️ CODShield AI</h1>
-        <p>
+      <aside className="sidebar">
+        <div className="brand">
+          <div className="brand-mark">₹</div>
+          <div>
+            <h1>CODShield AI</h1>
+            <p>Merchant dispatch desk</p>
+          </div>
+        </div>
+        <p className="side-note">
           Har COD order ko ship karne se pehle score karo — RTO ka risk,
           uski wajah, aur sahi action: ship, call-verify, partial prepaid, ya hold.
         </p>
-      </header>
+        <div className="side-stats">
+          <span>Precision <b>53.7%</b></span>
+          <span>ML precision <b>60.3%</b></span>
+          <span>AUC <b>0.708</b></span>
+        </div>
+      </aside>
+      <div className="content">
 
       <div className="tabs">
         {[["single", "Single order"], ["batch", "Batch CSV"], ["dashboard", "Merchant dashboard"]].map(
@@ -416,6 +428,7 @@ export default function App() {
           </p>
         </section>
       )}
+      </div>
     </div>
   );
 }
