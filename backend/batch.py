@@ -14,7 +14,7 @@ from scorer import RTO_COST_INR, score_order
 
 def score_batch(orders: list, lang: str = "en") -> dict:
     results = []
-    for order in orders:
+    for index, order in enumerate(orders):
         result = score_order(order, lang=lang)
         results.append(
             {

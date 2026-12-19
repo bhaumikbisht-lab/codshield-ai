@@ -10,7 +10,7 @@ const SAMPLES = {
   regular: {
     labelKey: "genuine",
     order: {
-      name: "Priya Sharma", phone: "9812345678",
+      name: "Priya Sharma", phone: "9822041736",
       address: "Flat 402, Sai Heights, MG Road, near City Mall, Pune, 411001",
       pincode: "411001", city: "Pune", order_value: 1499,
       past_orders: 6, past_rto: 0, is_first_order: false,
@@ -19,7 +19,7 @@ const SAMPLES = {
   addressFix: {
     labelKey: "messy",
     order: {
-      name: "Rahul Verma", phone: "9822034567",
+      name: "Rahul Verma", phone: "9823174605",
       address: "bhaiya mandir ke paas wala ghar hai, chowk se left lena, Nanded - 400001",
       pincode: "400001", city: "Nanded", order_value: 3499,
       past_orders: 0, past_rto: 0, is_first_order: true,
@@ -28,16 +28,16 @@ const SAMPLES = {
   prepaid: {
     labelKey: "prepaidCase",
     order: {
-      name: "Amit Patel", phone: "9890012345",
-      address: "MG Road, near City Mall, Pune, 110001",
-      pincode: "110001", city: "Pune", order_value: 2999,
+      name: "Amit Patel", phone: "989023176",
+      address: "MG Road, Pune, 411001",
+      pincode: "411001", city: "Pune", order_value: 2999,
       past_orders: 4, past_rto: 2, is_first_order: false,
     },
   },
   repeatReturns: {
     labelKey: "risky",
     order: {
-      name: "Suresh Yadav", phone: "981234567",
+      name: "Suresh Yadav", phone: "981204736",
       address: "Main Bazaar, Mumbai, 110001",
       pincode: "110001", city: "Mumbai", order_value: 4999,
       past_orders: 5, past_rto: 3, is_first_order: false,
@@ -47,10 +47,10 @@ const SAMPLES = {
 
 const SAMPLE_CSV = [
   "name,phone,address,pincode,city,order_value,past_orders,past_rto,is_first_order",
-  'Priya Sharma,9812345678,"Flat 402, Sai Heights, MG Road, near City Mall, Pune, 411001",411001,Pune,1499,6,0,false',
-  'Suresh Yadav,981234567,"Main Bazaar, Mumbai, 110001",110001,Mumbai,4999,5,3,false',
-  'Rahul Verma,9822034567,"bhaiya mandir ke paas wala ghar hai, chowk se left lena, Nanded - 400001",400001,Nanded,3499,0,0,true',
-  'Amit Patel,9890012345,"MG Road, near City Mall, Pune, 110001",110001,Pune,2999,4,2,false',
+  'Priya Sharma,9822041736,"Flat 402, Sai Heights, MG Road, near City Mall, Pune, 411001",411001,Pune,1499,6,0,false',
+  'Suresh Yadav,981204736,"Main Bazaar, Mumbai, 110001",110001,Mumbai,4999,5,3,false',
+  'Rahul Verma,9823174605,"bhaiya mandir ke paas wala ghar hai, chowk se left lena, Nanded - 400001",400001,Nanded,3499,0,0,true',
+  'Amit Patel,989023176,"MG Road, Pune, 411001",411001,Pune,2999,4,2,false',
   'Sneha Rao,9822011223,"House No. 12, Station Road, near Railway Station, Nagpur, 440001",440001,Nagpur,899,2,0,false',
 ].join("\n");
 
@@ -72,6 +72,12 @@ export default function App() {
   const [batch, setBatch] = useState(null);
   const [dashboard, setDashboard] = useState(null);
   const [threshold, setThreshold] = useState(35);
+  const [activeSample, setActiveSample] = useState("addressFix");
+
+  useEffect(() => {
+    score(SAMPLES.addressFix.order, "en");
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   useEffect(() => {
     fetch(`${API}/evaluation`)
@@ -158,12 +164,27 @@ export default function App() {
 
   function loadSample(key) {
     const sample = SAMPLES[key].order;
+    setActiveSample(key);
     setOrder(sample);
     score(sample);
   }
 
   const set = (field) => (e) =>
     setOrder({ ...order, [field]: e.target.type === "checkbox" ? e.target.checked : e.target.value });
+
+  function download(filename, text) {
+    const url = URL.createObjectURL(new Blob([text], { type: "text/csv" }));
+    const a = document.createElement("a");
+    a.href = url; a.download = filename; a.click();
+    URL.revokeObjectURL(url);
+  }
+  function resultsCsv(b) {
+    const esc = (v) => `"${String(v).replaceAll('"', '""')}"`;
+    return [
+      "order_id,name,city,order_value,score,action,top_reason",
+      ...b.results.map((r) => [r.order_id, esc(r.name), r.city, r.order_value, r.score, r.action, esc(r.top_reason)].join(",")),
+    ].join("\n");
+  }
 
   const sim = evaluation?.rupee_simulation;
   const metrics = evaluation?.metrics;
@@ -187,14 +208,31 @@ export default function App() {
         </div>
         <p className="side-note">{t.sideNote}</p>
         <div className="side-stats">
-          <span>{t.precision} <b>53.7%</b></span>
-          <span>{t.mlPrecision} <b>60.3%</b></span>
-          <span>AUC <b>0.708</b></span>
+          <span>{t.statLangs} <b>EN · हिंदी · मराठी</b></span>
+          <span>{t.statActions} <b>4</b></span>
+          <span>{t.statOrders} <b>400</b></span>
         </div>
         <p className="side-note" style={{ fontSize: 12, marginTop: 14 }}>{t.demoNote}</p>
+        <div className="side-foot">
+          <a href="https://github.com/bhaumikbisht-lab/codshield-ai" target="_blank" rel="noreferrer">
+            {t.codeOnGithub} ↗
+          </a>
+          <span>{t.builtWith}</span>
+          <span>{t.byline}</span>
+        </div>
       </aside>
 
       <div className="content">
+        <header className="hero">
+          <h2>{t.heroTitle}</h2>
+          <p>{t.heroSub}</p>
+          <div className="legend">
+            <span><i style={{ background: ACTION_COLOR.ship }} />0–34 {t.ship}</span>
+            <span><i style={{ background: ACTION_COLOR.call_verify }} />35–59 {t.callVerify}</span>
+            <span><i style={{ background: ACTION_COLOR.partial_prepaid }} />60–79 {t.prepaid}</span>
+            <span><i style={{ background: ACTION_COLOR.hold }} />80+ {t.hold}</span>
+          </div>
+        </header>
         <div className="tabs">
           {[["single", t.tabSingle], ["batch", t.tabBatch], ["dashboard", t.tabDashboard]].map(
             ([key, label]) => (
@@ -210,6 +248,24 @@ export default function App() {
             <p className="muted">{t.batchNote}</p>
             <textarea rows={7} value={batchText} placeholder={SAMPLE_CSV}
               onChange={(e) => setBatchText(e.target.value)} />
+            <div className="samples" style={{ marginTop: 12 }}>
+              <label className="action-link" style={{ cursor: "pointer" }}>
+                {t.uploadCsv}
+                <input type="file" accept=".csv,text/csv" style={{ display: "none" }}
+                  onChange={(e) => {
+                    const f = e.target.files?.[0];
+                    if (f) f.text().then(setBatchText);
+                  }} />
+              </label>
+              <button onClick={() => download("codshield-template.csv", SAMPLE_CSV)}>
+                {t.downloadTemplate}
+              </button>
+              {batch && (
+                <button onClick={() => download("codshield-results.csv", resultsCsv(batch))}>
+                  {t.exportResults}
+                </button>
+              )}
+            </div>
             <button className="primary" onClick={() => scoreBatch()}>{t.batchBtn}</button>
             {error && <p className="error">{error}</p>}
             {batch && (
@@ -221,14 +277,25 @@ export default function App() {
                   <div><b>₹{inr(batch.prepaid_to_collect_inr)}</b><span>{t.prepaidCollect}</span></div>
                 </div>
                 <h3>{t.riskiest}</h3>
-                <ul>
-                  {batch.results.map((r, i) => (
-                    <li key={i}>
-                      <b>{r.score}</b> · {r.name} ({r.city}) · ₹{inr(r.order_value)} ·{" "}
-                      {r.action_label} — {r.top_reason}
-                    </li>
-                  ))}
-                </ul>
+                <div className="table-wrap">
+                  <table>
+                    <thead><tr>
+                      <th>{t.colScore}</th><th>{t.colCustomer}</th><th>{t.colValue}</th>
+                      <th>{t.colAction}</th><th>{t.colReason}</th>
+                    </tr></thead>
+                    <tbody>
+                      {batch.results.map((r) => (
+                        <tr key={r.order_id}>
+                          <td><b style={{ color: ACTION_COLOR[r.action] }}>{r.score}</b></td>
+                          <td>{r.name} ({r.city})</td>
+                          <td>₹{inr(r.order_value)}</td>
+                          <td>{r.action_label}</td>
+                          <td>{r.top_reason}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
               </>
             )}
           </section>
@@ -254,19 +321,37 @@ export default function App() {
               </div>
             ))}
             <h3>{t.riskiest10}</h3>
-            <ul>
-              {dashboard.riskiest_orders.map((r, i) => (
-                <li key={i}><b>{r.score}</b> · {r.name} ({r.city}) · {r.action_label} — {r.top_reason}</li>
-              ))}
-            </ul>
+            <div className="table-wrap">
+              <table>
+                <thead><tr>
+                  <th>{t.colScore}</th><th>{t.colOrder}</th><th>{t.colValue}</th>
+                  <th>{t.colAction}</th><th>{t.colReason}</th>
+                </tr></thead>
+                <tbody>
+                  {dashboard.riskiest_orders.map((r) => (
+                    <tr key={r.order_id}>
+                      <td><b style={{ color: ACTION_COLOR[r.action] }}>{r.score}</b></td>
+                      <td>#{r.order_id} · {r.city}</td>
+                      <td>₹{inr(r.order_value)}</td>
+                      <td>{r.action_label}</td>
+                      <td>{r.top_reason}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
           </section>
         )}
 
         {tab === "single" && (
           <>
+            <p className="samples-label">{t.trySamples}</p>
             <div className="samples">
               {Object.entries(SAMPLES).map(([key, s]) => (
-                <button key={key} onClick={() => loadSample(key)}>{t[s.labelKey]}</button>
+                <button key={key} onClick={() => loadSample(key)}
+                  className={activeSample === key ? "sample active" : "sample"}>
+                  {t[s.labelKey]}
+                </button>
               ))}
             </div>
 
@@ -302,7 +387,7 @@ export default function App() {
                   <>
                     <div className="score-wrap">
                       <div className="score" style={{ color: ACTION_COLOR[result.action] }}>
-                        {result.score}
+                        <span>{result.score}<small>/100</small></span>
                       </div>
                       <div>
                         <div className="action" style={{ color: ACTION_COLOR[result.action] }}>
@@ -310,7 +395,7 @@ export default function App() {
                         </div>
                         <div className="muted">
                           {t.estChance} {(result.estimated_rto_probability * 100).toFixed(0)}%
-                          {" · "}₹{result.expected_loss_inr} {t.expectedLoss}
+                          {" · "}₹{result.expected_loss_inr} {t.expectedLoss} ({t.lossBasis})
                         </div>
                         {result.prepaid_amount > 0 && (
                           <div className="prepaid">
@@ -341,6 +426,7 @@ export default function App() {
                       </>
                     )}
 
+                    <p className="muted">{t.numbersNote}</p>
                     {result.ml_rto_probability !== undefined && (
                       <p className="muted">
                         {t.mlOpinion}{" "}
@@ -380,6 +466,7 @@ export default function App() {
           </>
         )}
 
+        <footer className="foot">{t.footerNote}</footer>
         {evaluation && (
           <section className="card evaluation">
             <h2>{t.evalTitle} — {evaluation.evaluation_method}</h2>
@@ -397,7 +484,7 @@ export default function App() {
                 <div className="bar small">
                   <div style={{ width: `${(b.rto_rate || 0) * 100}%` }} />
                 </div>
-                <b>{b.rto_rate === null ? "—" : `${Math.round(b.rto_rate * 100)}% ${t.rtoWord}`}</b>
+                <b>{b.rto_rate === null ? "—" : `${Math.round(b.rto_rate * 100)}% ${t.rtoWord}`}{b.orders < 10 ? ` (${t.smallSample})` : ""}</b>
               </div>
             ))}
 
@@ -433,6 +520,7 @@ export default function App() {
             ))}
 
             <p className="muted">{t.simText(sim)}</p>
+            <p className="muted">{t.dataNote}</p>
           </section>
         )}
       </div>
