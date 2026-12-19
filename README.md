@@ -15,6 +15,12 @@ questions a merchant actually has:
 3. **What should I do?** — ship it, call-verify it, ask for a small
    partial prepaid (rest stays COD), or hold it.
 
+The interface and every score explanation are available in **English
+(default), Hindi and Marathi** — switch language in the sidebar; the
+API takes a `lang` field (`en` | `hi` | `mr`) and returns reasons,
+action labels and next-step messages in that language. The score itself
+never changes with language.
+
 The key idea is **conversion, not rejection**. Blocking every risky order
 also blocks genuine customers. A small partial-prepaid ask
 (max(₹99, 10% of order value)) filters fake orders while a genuine

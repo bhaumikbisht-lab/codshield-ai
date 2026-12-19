@@ -117,5 +117,20 @@ class TestMLAndBatch(unittest.TestCase):
                          max(r["score"] for r in summary["results"]))
 
 
+class TestI18n(unittest.TestCase):
+    def test_three_languages(self):
+        labels = {score_order(RISKY, lang=lang)["action_label"] for lang in ("en", "hi", "mr")}
+        self.assertEqual(len(labels), 3)
+        for lang in ("en", "hi", "mr"):
+            result = score_order(RISKY, lang=lang)
+            self.assertEqual(result["score"], 83)  # language never changes the score
+            self.assertTrue(all(result["reasons"]))
+        # unknown language falls back to English
+        self.assertEqual(
+            score_order(RISKY, lang="xx")["action_label"],
+            score_order(RISKY, lang="en")["action_label"],
+        )
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -8,13 +8,14 @@ how many rupees of expected RTO loss are sitting in the pile.
 
 from collections import Counter
 
+from i18n import strings
 from scorer import RTO_COST_INR, score_order
 
 
-def score_batch(orders: list) -> dict:
+def score_batch(orders: list, lang: str = "en") -> dict:
     results = []
     for order in orders:
-        result = score_order(order)
+        result = score_order(order, lang=lang)
         results.append(
             {
                 "order_id": order.get("order_id") or order.get("name") or "-",
@@ -26,7 +27,7 @@ def score_batch(orders: list) -> dict:
                 "action_label": result["action_label"],
                 "prepaid_amount": result["prepaid_amount"],
                 "expected_loss_inr": result["expected_loss_inr"],
-                "top_reason": result["reasons"][0] if result["reasons"] else "Koi risk signal nahi",
+                "top_reason": result["reasons"][0] if result["reasons"] else strings(lang)["no_risk"],
             }
         )
 

@@ -45,6 +45,7 @@ class OrderIn(BaseModel):
     past_rto: int = Field(0, ge=0)
     is_first_order: bool = False
     cancelled_phones: Optional[list[str]] = None
+    lang: str = "en"  # en | hi | mr
 
 
 @app.get("/health")
@@ -66,7 +67,10 @@ def score(order: OrderIn):
     # Parse first (Gemini if key present, rules fallback otherwise) so the
     # response can show what the system understood from a messy address.
     data["parsed_address"] = parse_address(data["address"])
-    result = score_order(data, cancelled_phones=set(data.pop("cancelled_phones") or []))
+    lang = data.pop("lang", "en")
+    result = score_order(
+        data, cancelled_phones=set(data.pop("cancelled_phones") or []), lang=lang
+    )
     # ML second opinion: benchmark model probability next to the rule score.
     result["ml_rto_probability"] = round(
         _ml_model().predict_proba_one(extract_features(data)), 3
@@ -76,18 +80,19 @@ def score(order: OrderIn):
 
 class BatchIn(BaseModel):
     orders: list[OrderIn]
+    lang: str = "en"
 
 
 @app.post("/score-batch")
 def score_batch_endpoint(payload: BatchIn):
-    return score_batch([o.model_dump() for o in payload.orders])
+    return score_batch([o.model_dump() for o in payload.orders], lang=payload.lang)
 
 
 @app.get("/dashboard")
-def dashboard():
+def dashboard(lang: str = "en"):
     """Merchant-morning view over the demo dataset: action split and
     rupees at risk, exactly what dispatch planning needs."""
-    return score_batch(load_orders())
+    return score_batch(load_orders(), lang=lang)
 
 
 @app.post("/parse-address")
