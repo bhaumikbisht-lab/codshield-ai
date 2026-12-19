@@ -18,7 +18,7 @@ def score_batch(orders: list, lang: str = "en") -> dict:
         result = score_order(order, lang=lang)
         results.append(
             {
-                "order_id": order.get("order_id") or order.get("name") or "-",
+                "order_id": order.get("order_id") or f"#{index + 1}",
                 "name": order.get("name"),
                 "city": order.get("city"),
                 "order_value": float(order.get("order_value") or 0),
