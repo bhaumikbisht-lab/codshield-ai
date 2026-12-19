@@ -3,6 +3,8 @@
 import unittest
 
 from address_parser import parse_address_rules
+from batch import score_batch
+from ml_model import LogisticRegression, extract_features
 from evaluate import evaluate
 from generate_data import generate
 from scorer import is_valid_phone, looks_gibberish, score_order
@@ -91,6 +93,28 @@ class TestDataAndEvaluation(unittest.TestCase):
         self.assertTrue(0 < report["metrics"]["precision"] <= 1)
         bands = [b["rto_rate"] for b in report["score_bands"] if b["orders"] >= 10]
         self.assertEqual(bands, sorted(bands))  # calibration is monotonic
+
+
+class TestMLAndBatch(unittest.TestCase):
+    def test_ml_learns_signal(self):
+        from evaluate import load_orders
+        rows = load_orders()
+        model = LogisticRegression().fit(
+            [extract_features(r) for r in rows], [r["label_rto"] for r in rows]
+        )
+        self.assertGreater(
+            model.predict_proba_one(extract_features(RISKY)),
+            model.predict_proba_one(extract_features(GENUINE)),
+        )
+        self.assertTrue(model.feature_importance())
+
+    def test_batch_summary(self):
+        summary = score_batch([GENUINE, RISKY])
+        self.assertEqual(summary["total_orders"], 2)
+        self.assertEqual(summary["action_counts"]["ship"], 1)
+        self.assertEqual(summary["action_counts"]["hold"], 1)
+        self.assertEqual(summary["riskiest_orders"][0]["score"],
+                         max(r["score"] for r in summary["results"]))
 
 
 if __name__ == "__main__":

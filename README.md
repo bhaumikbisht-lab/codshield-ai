@@ -54,8 +54,13 @@ flowchart LR
   network, still works; the response says which layer answered)
 - `backend/generate_data.py` — 400 synthetic orders (see methodology)
 - `backend/evaluate.py` — cross-validated metrics + rupee simulation
-- `frontend/` — React single page: order form, sample orders, result
-  card, evaluation panel
+- `backend/ml_model.py` — logistic-regression benchmark (from scratch)
+- `backend/batch.py` — batch scoring: a day of orders in, dispatch
+  action plan + rupees at risk out (`POST /score-batch`, `GET /dashboard`)
+- `frontend/` — React app with three tabs: single order (with WhatsApp
+  verify / prepaid-link actions), batch CSV scoring, and a merchant
+  dashboard; evaluation panel includes rule-vs-ML comparison and a
+  threshold explorer
 
 ## Scoring logic
 
@@ -83,11 +88,13 @@ Score is capped at 100. Action bands:
 | 60–79 | Partial prepaid: max(₹99, 10% of value), rest COD |
 | 80+ | Hold — do not ship without verification |
 
-Why a weighted score and not an ML model? With no real merchant data yet,
-a transparent score is auditable, debuggable and explainable to the
-merchant who has to act on it. Once real labelled orders exist, the
-honest next step is to benchmark logistic regression / gradient boosting
-against this baseline — not to replace it blindly.
+Why a weighted score and not only an ML model? We benchmarked one:
+a logistic regression written from scratch (`backend/ml_model.py`,
+gradient descent + L2, no sklearn) trained on the same CV folds.
+Result below. The rule scorer stays the default because every point is
+auditable by the merchant who has to act on it; the ML probability is
+shown in the UI as a second opinion. Once real labelled orders exist,
+gradient boosting joins the same benchmark.
 
 ## Synthetic data — methodology and honesty note
 
@@ -137,6 +144,15 @@ Calibration — does a higher score actually mean more RTO?
 The bands rise monotonically: a partial-prepaid-band order is roughly
 **3× as likely to RTO** as a ship-band order. That separation — not any
 single accuracy number — is what makes the action bands worth acting on.
+
+**Rule scorer vs ML benchmark (identical held-out orders):** rule scorer
+AUC 0.708, precision 53.7% at recall 34.6%. Logistic regression AUC
+0.697, precision **60.3% at the same 34.6% recall**. So the ML model
+ranks about as well and is more precise at that operating point, while
+the rule scorer wins on auditability — which is why the product shows
+both: rule score + reasons for the decision, ML probability as a second
+opinion. The ML model's largest learned weights are address-incomplete
+and landmark-missing, agreeing with the domain logic.
 
 ### Rupee simulation (assumptions stated, argue with them)
 

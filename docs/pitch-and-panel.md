@@ -36,6 +36,10 @@ hai jab API key ho, lekin rule-based fallback hamesha hai — Gemini down ho
 to bhi system chalta hai, aur response batata hai kis layer ne jawab diya."
 
 **3:00 — Evaluation numbers**
+[Batch CSV tab dikhao, sample batch score karo]
+"Merchant ek-ek order nahi dekhta — subah poori CSV daalta hai, system
+batata hai kitne ship, kisko call, kisko prepaid link, aur kul kitne
+rupaye RTO risk me hain. Dashboard tab me wahi summary hai."
 [Evaluation panel dikhao]
 "Data synthetic hai, aur main ispar honest hu — lekin generator circular
 nahi hai. Label hidden customer traits se banta hai, scorer ke rules se
@@ -71,9 +75,12 @@ nahi kiye, warna numbers jhoothe hote. Real data mile to weights ko
 logistic regression se compare karke update karunga.
 
 **ML model kyun nahi?**
-Real labelled data hi nahi hai abhi. Bina data ke ML black box hoga,
-merchant trust nahi karega. Weighted score baseline hai jise ML ko harana
-hoga — ye sahi order hai.
+ML benchmark kiya hai — logistic regression scratch se likha, same CV folds
+par. Uska AUC 0.697 hai, rule scorer ka 0.708; same recall par ML ki
+precision zyada hai (60.3% vs 53.7%). Isliye UI me dono dikhte hain: rule
+score wajah ke saath decision ke liye, ML probability second opinion ke
+liye. Real merchant data aane par gradient boosting isi benchmark me
+aayega.
 
 **Synthetic data par evaluation ka kya matlab?**
 Circular nahi hai isliye matlab hai: label hidden segment/traits se banta

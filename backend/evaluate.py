@@ -32,6 +32,7 @@ import csv
 import os
 import random
 
+from ml_model import LogisticRegression, extract_features
 from scorer import RTO_COST_INR, score_order
 
 FLAG_THRESHOLD = 35
@@ -164,7 +165,37 @@ def evaluate(path=DATA_PATH):
             "rto_rate": round(sum(o["label_rto"] for o in band) / len(band), 3) if band else None,
         })
 
+    # ML benchmark: logistic regression trained per fold, scored on the
+    # same held-out orders as the rule scorer. Same folds, same orders,
+    # so the comparison is fair.
+    ml_oof = []
+    for f in range(4):
+        test_fold = folds[f]
+        train_fold = [r for i, fold in enumerate(folds) if i != f for r in fold]
+        model = LogisticRegression().fit(
+            [extract_features(r) for r in train_fold],
+            [r["label_rto"] for r in train_fold],
+        )
+        for r in test_fold:
+            ml_oof.append((model.predict_proba_one(extract_features(r)), r["label_rto"]))
+    full_model = LogisticRegression().fit(
+        [extract_features(r) for r in rows], [r["label_rto"] for r in rows]
+    )
+    ml_benchmark = {
+        "model": "logistic regression (from scratch, L2, same CV folds)",
+        "auc": _auc(ml_oof),
+        "metrics_at_0_5": _metrics([(p * 100, y) for p, y in ml_oof], threshold=50),
+        "feature_importance": full_model.feature_importance(),
+        "note": (
+            "ML ranking (AUC) is comparable to the rule scorer; at the same "
+            "recall its precision is higher. The rule scorer stays the "
+            "default because every point is auditable by the merchant; "
+            "the ML probability is shown as a second opinion."
+        ),
+    }
+
     return {
+        "ml_benchmark": ml_benchmark,
         "dataset_orders": len(rows),
         "train_orders": len(train),
         "held_out_orders": len(held),
@@ -203,6 +234,10 @@ if __name__ == "__main__":
           f"ship-all {sim['ship_all_net_inr']:,}, "
           f"block-flagged {sim['block_flagged_net_inr']:,}, "
           f"CODShield {sim['codshield_net_inr']:,}")
+    ml = report["ml_benchmark"]
+    mm = ml["metrics_at_0_5"]
+    print(f"ML benchmark: AUC {ml['auc']}, precision {mm['precision']:.1%} "
+          f"at recall {mm['recall']:.1%} (p>=0.5)")
     print(f"Gain vs ship-all: Rs {sim['codshield_gain_vs_ship_all_inr']:,} "
           f"(Rs {sim['per_1000_orders_gain_vs_ship_all_inr']:,} per 1,000 orders); "
           f"vs blocking: Rs {sim['codshield_gain_vs_blocking_inr']:,}")

@@ -14,7 +14,9 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
 from address_parser import parse_address
-from evaluate import evaluate
+from batch import score_batch
+from evaluate import evaluate, load_orders
+from ml_model import LogisticRegression, extract_features
 from scorer import score_order
 
 app = FastAPI(
@@ -50,13 +52,42 @@ def health():
     return {"status": "ok", "service": "codshield-ai"}
 
 
+@lru_cache(maxsize=1)
+def _ml_model():
+    rows = load_orders()
+    return LogisticRegression().fit(
+        [extract_features(r) for r in rows], [r["label_rto"] for r in rows]
+    )
+
+
 @app.post("/score")
 def score(order: OrderIn):
     data = order.model_dump()
     # Parse first (Gemini if key present, rules fallback otherwise) so the
     # response can show what the system understood from a messy address.
     data["parsed_address"] = parse_address(data["address"])
-    return score_order(data, cancelled_phones=set(data.pop("cancelled_phones") or []))
+    result = score_order(data, cancelled_phones=set(data.pop("cancelled_phones") or []))
+    # ML second opinion: benchmark model probability next to the rule score.
+    result["ml_rto_probability"] = round(
+        _ml_model().predict_proba_one(extract_features(data)), 3
+    )
+    return result
+
+
+class BatchIn(BaseModel):
+    orders: list[OrderIn]
+
+
+@app.post("/score-batch")
+def score_batch_endpoint(payload: BatchIn):
+    return score_batch([o.model_dump() for o in payload.orders])
+
+
+@app.get("/dashboard")
+def dashboard():
+    """Merchant-morning view over the demo dataset: action split and
+    rupees at risk, exactly what dispatch planning needs."""
+    return score_batch(load_orders())
 
 
 @app.post("/parse-address")
