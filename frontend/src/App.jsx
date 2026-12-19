@@ -232,6 +232,11 @@ export default function App() {
             <span><i style={{ background: ACTION_COLOR.partial_prepaid }} />60–79 {t.prepaid}</span>
             <span><i style={{ background: ACTION_COLOR.hold }} />80+ {t.hold}</span>
           </div>
+          <p className="hero-by">
+            {t.byline} ·{" "}
+            <a href="https://github.com/bhaumikbisht-lab/codshield-ai" target="_blank" rel="noreferrer">{t.codeOnGithub} ↗</a>
+            {" · "}<a href="#evaluation">{t.evalTitle} ↓</a>
+          </p>
         </header>
         <div className="tabs">
           {[["single", t.tabSingle], ["batch", t.tabBatch], ["dashboard", t.tabDashboard]].map(
@@ -466,9 +471,8 @@ export default function App() {
           </>
         )}
 
-        <footer className="foot">{t.footerNote}</footer>
         {evaluation && (
-          <section className="card evaluation">
+          <section className="card evaluation" id="evaluation">
             <h2>{t.evalTitle} — {evaluation.evaluation_method}</h2>
             <div className="stats">
               <div><b>{(metrics.precision * 100).toFixed(1)}%</b><span>{t.precisionSub}</span></div>
@@ -523,6 +527,7 @@ export default function App() {
             <p className="muted">{t.dataNote}</p>
           </section>
         )}
+        <footer className="foot">{t.footerNote}</footer>
       </div>
     </div>
   );
