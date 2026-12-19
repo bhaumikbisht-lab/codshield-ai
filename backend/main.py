@@ -4,11 +4,13 @@ Run:  uvicorn main:app --reload --port 8000
 Docs: http://localhost:8000/docs
 """
 
+import os
 from functools import lru_cache
 from typing import Optional
 
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
 from address_parser import parse_address
@@ -70,3 +72,11 @@ def _evaluation():
 @app.get("/evaluation")
 def evaluation():
     return _evaluation()
+
+
+# Production single-service deploy: if the React build exists next to the
+# backend (frontend/dist), serve it at / so one URL is the whole demo.
+# Mounted last so API routes above always win.
+_DIST = os.path.join(os.path.dirname(__file__), "..", "frontend", "dist")
+if os.path.isdir(_DIST):
+    app.mount("/", StaticFiles(directory=_DIST, html=True), name="frontend")

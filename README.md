@@ -194,6 +194,21 @@ curl -X POST http://localhost:8000/score -H "Content-Type: application/json" -d 
 #    address incomplete +15, first-order high value +10
 ```
 
+## Deploy (one URL, free tier)
+
+The Dockerfile builds the React frontend and lets FastAPI serve the page
+and the API from a single service, so the whole demo is one link:
+
+```bash
+docker build -t codshield-ai .
+docker run -p 8000:8000 codshield-ai   # http://localhost:8000
+```
+
+On Render: New → Blueprint → connect this repo (`render.yaml` is included,
+free plan, Singapore region, health check on `/health`). Note the free
+tier sleeps when idle, so the first load after a break can take ~30–60s —
+open the link once before showing it to anyone.
+
 ## Limitations
 
 - Synthetic data: signal strengths and the ₹ simulation assumptions

@@ -1,6 +1,9 @@
 import { useEffect, useState } from "react";
 
-const API = "http://localhost:8000";
+// Dev: Vite on :5173, API on :8000. Production: one service serves both.
+const API =
+  import.meta.env.VITE_API_URL ||
+  (window.location.port === "5173" ? "http://localhost:8000" : "");
 
 const SAMPLES = {
   genuine: {
